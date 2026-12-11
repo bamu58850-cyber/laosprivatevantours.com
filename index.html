@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Benjamin Transportation | Laos Private Van Tours (laosprivatevantours.com)</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f2942'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial,sans-serif' font-weight='900' font-size='28' fill='%23ffffff'%3EBT%3C/text%3E%3C/svg%3E">
-<meta name="description" content="Private VIP Toyota HiAce GL 8-van fleet for Nong Khai border, Vientiane Airport, Vang Vieng & Luang Prabang transfers. Instant WhatsApp quote & direct BCEL / Thai QR / UnionPay payment.">
+<meta name="description" content="Private VIP Toyota HiAce GL 8-van fleet (max 10 pax with luggage) for Nong Khai border, Vientiane Airport & Vang Vieng transfers. Instant WhatsApp quote & Laos BCEL OnePay payment.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://laosprivatevantours.com/">
 <meta property="og:title" content="Benjamin Transportation | Laos Private Van Tours">
-<meta property="og:description" content="8-Van VIP Toyota HiAce GL Fleet · Vang Vieng · Vientiane · Nong Khai · Instant WhatsApp Booking & Direct BCEL / Thai QR Pay.">
+<meta property="og:description" content="8-Van VIP Toyota HiAce GL Fleet · Max 10 Pax with Luggage · Instant WhatsApp Booking & Laos BCEL OnePay.">
 <meta property="og:image" content="https://laosprivatevantours.com/assets/93_minivan/fleet_lineup.jpg">
 <style>
   :root {
@@ -85,7 +85,7 @@
     font-size: 11.5px; font-weight: 900; padding: 4px 12px; border-radius: 999px; margin-bottom: 10px;
   }
   .hero h1 { margin: 0 0 8px; font-size: 32px; font-weight: 900; line-height: 1.15; }
-  .hero p { margin: 0 0 16px; font-size: 15px; color: #f1f5f9; max-width: 610px; font-weight: 600; }
+  .hero p { margin: 0 0 16px; font-size: 15px; color: #f1f5f9; max-width: 620px; font-weight: 600; }
   .hero-cta {
     display: inline-block; background: var(--green); color: #fff; text-decoration: none;
     padding: 10px 22px; border-radius: 999px; font-weight: 800; font-size: 14px;
@@ -104,7 +104,7 @@
     background: #dcfce7; border: 1px solid #86efac; padding: 4px 12px; border-radius: 999px;
   }
   .sec-title { margin: 0 0 14px; font-size: 21px; font-weight: 900; color: var(--navy); }
-  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(250px, 100%), 1fr)); gap: 16px; margin-bottom: 28px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(250px, 100%), 1fr)); gap: 16px; margin-bottom: 24px; }
   .card {
     background: var(--card); border: 1.5px solid var(--border); border-radius: 14px;
     overflow: hidden; box-shadow: 0 4px 14px rgba(15, 23, 42, 0.05); display: flex; flex-direction: column;
@@ -125,6 +125,17 @@
     padding: 7px 14px; font-size: 12px; font-weight: 800; cursor: pointer;
     white-space: nowrap; flex-shrink: 0;
   }
+
+  /* Fleet Real-Photo Gallery */
+  .gallery-sec { margin-bottom: 26px; }
+  .gallery-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(240px, 100%), 1fr)); gap: 12px; }
+  .g-card {
+    background: #fff; border: 1.5px solid var(--border); border-radius: 12px; overflow: hidden;
+    cursor: zoom-in; box-shadow: 0 3px 10px rgba(15,23,42,0.05); transition: transform .15s ease;
+  }
+  .g-card:hover { transform: translateY(-2px); }
+  .g-card img { width: 100%; height: 160px; object-fit: cover; display: block; }
+  .g-cap { padding: 8px 11px; font-size: 12px; font-weight: 700; color: #334155; }
 
   .book-panel {
     background: #fff; border: 2px solid #0284c7; border-radius: 16px;
@@ -174,9 +185,9 @@
   }
   .qr-modal.open { display: flex; }
   .qr-modal-box {
-    background: #fff; border-radius: 16px; padding: 16px; max-width: 380px; width: 100%; text-align: center;
+    background: #fff; border-radius: 16px; padding: 16px; max-width: 440px; width: 100%; text-align: center;
   }
-  .qr-modal-box img { width: 100%; height: auto; border-radius: 10px; display: block; }
+  .qr-modal-box img { width: 100%; max-height: 75vh; object-fit: contain; border-radius: 10px; display: block; margin: 0 auto; }
   .qr-close-btn {
     margin-top: 12px; background: var(--navy); color: #fff; border: none; border-radius: 999px;
     padding: 8px 22px; font-size: 13px; font-weight: 800; cursor: pointer;
@@ -231,19 +242,24 @@
   <div class="hero-inner">
     <span class="hero-pill" id="hero-pill">THAILAND · LAOS PRIVATE MINIVAN FLEET</span>
     <h1 id="hero-title">The Journey Is Yours</h1>
-    <p id="hero-desc">Nong Khai · Vientiane · Vang Vieng private Toyota HiAce GL fleet. Instant WhatsApp quote &amp; BCEL / Thai QR payment ready.</p>
+    <p id="hero-desc">Nong Khai · Vientiane · Vang Vieng private Toyota HiAce GL fleet (max 10 pax with luggage). Instant WhatsApp quote &amp; Laos BCEL OnePay ready.</p>
     <a class="hero-cta" href="#book-box" id="hero-cta">Request Best Offer →</a>
   </div>
 </section>
 
 <div class="container">
   <div class="info-bar">
-    <span id="office-txt">🚐 Modern Toyota HiAce GL Fleet · Individual VIP Captain Seats · Large Luggage Space</span>
+    <span id="office-txt">🚐 Modern Toyota HiAce GL Fleet · Max 10 Pax with Luggage · VIP Captain Seats</span>
     <a class="wa-top-link" href="https://wa.me/8562097696976" target="_blank" rel="noopener">💬 WhatsApp: +856 20 97 696 976</a>
   </div>
 
   <h2 class="sec-title" id="sec-tours">Our Private Fleet &amp; Popular Routes</h2>
   <div class="grid" id="tours-grid"></div>
+
+  <div class="gallery-sec">
+    <h2 class="sec-title" id="sec-gallery">Real Van &amp; Interior Photos</h2>
+    <div class="gallery-grid" id="gallery-grid"></div>
+  </div>
 
   <div class="book-panel" id="book-box">
     <h2 style="margin:0 0 4px;font-size:19px;" id="book-title">Get Your Best Private Van Quote</h2>
@@ -262,8 +278,8 @@
         <input type="date" id="inp-date" value="2026-12-12" />
       </div>
       <div class="field">
-        <label id="lbl-pax">Number of Passengers</label>
-        <input type="number" id="inp-pax" min="1" max="15" value="6" />
+        <label id="lbl-pax">Passengers (Max 10 w/ Luggage)</label>
+        <input type="number" id="inp-pax" min="1" max="10" value="6" oninput="clampPax(this)" />
       </div>
       <div class="field">
         <label id="lbl-trip">One-way or Round Trip</label>
@@ -277,12 +293,12 @@
 
     <div class="bcel-box">
       <div class="bcel-qr-wrap">
-        <img class="bcel-qr-img" src="assets/93_minivan/bcel_qr_clean.jpg" alt="BCEL OnePay / Lao QR - VANGVIENG PRIVATE VAN" onclick="openQrModal()" />
+        <img class="bcel-qr-img" src="assets/93_minivan/bcel_qr_clean.jpg" alt="Laos BCEL OnePay / LaoQR - VANGVIENG PRIVATE VAN" onclick="openQrModal()" />
         <span class="qr-hint" id="qr-hint">🔍 Tap QR to enlarge</span>
       </div>
       <div class="bcel-txt">
-        <strong id="bcel-title">💳 Direct Payment via BCEL OnePay / Thai QR / UnionPay (0% Fee)</strong>
-        <p id="bcel-desc">Scan directly with Lao banking apps (BCEL One), Thai banking apps (Thai QR Payment), UnionPay &amp; KHQR — zero middleman fees.</p>
+        <strong id="bcel-title">💳 Direct Payment via Laos BCEL OnePay / LaoQR (0% Fee)</strong>
+        <p id="bcel-desc">Scan directly with BCEL One (Laos LaoQR) or transfer to our Laos BCEL LAK bank account — zero middleman fees.</p>
         <div class="bank-card">
           <div><b>BCEL A/C Name:</b> SOUTCHAY INTHAVONG MR</div>
           <div><b>BCEL LAK A/C:</b> 140120000118056001</div>
@@ -290,10 +306,9 @@
           <div><b>Merchant ID:</b> mch6b16235b9ae23</div>
         </div>
         <div class="pay-badges">
-          <span class="pbadge">✓ BCEL OnePay (LAK)</span>
-          <span class="pbadge">✓ Thai QR Payment (🇹🇭)</span>
-          <span class="pbadge">✓ UnionPay (🇨🇳)</span>
-          <span class="pbadge">✓ KHQR / NAPAS</span>
+          <span class="pbadge">✓ BCEL OnePay (Laos)</span>
+          <span class="pbadge">✓ LaoQR (LAPNet)</span>
+          <span class="pbadge">✓ BCEL LAK Account</span>
           <span class="pbadge">✓ 0% Platform Fee</span>
         </div>
       </div>
@@ -307,8 +322,8 @@
 
 <div class="qr-modal" id="qr-modal" onclick="closeQrModal()">
   <div class="qr-modal-box" onclick="event.stopPropagation()">
-    <img src="assets/93_minivan/bcel_qr_clean.jpg" alt="BCEL OnePay Full QR Code" />
-    <div style="margin-top:8px;font-size:12.5px;color:#334155;font-weight:700;">VANGVIENG PRIVATE VAN · BCEL 140120000118056001 (LAK)</div>
+    <img id="modal-img" src="assets/93_minivan/bcel_qr_clean.jpg" alt="Zoomed Image" />
+    <div id="modal-cap" style="margin-top:8px;font-size:12.5px;color:#334155;font-weight:700;">VANGVIENG PRIVATE VAN · BCEL 140120000118056001 (LAK)</div>
     <button class="qr-close-btn" onclick="closeQrModal()" id="qr-close-txt">Close</button>
   </div>
 </div>
@@ -322,29 +337,36 @@ const I18N = {
     brandSub: "Vangvieng Private Minivan Tours · 8-Van VIP Fleet",
     heroPill: "THAILAND · LAOS PRIVATE MINIVAN FLEET",
     heroTitle: "The Journey Is Yours",
-    heroDesc: "Nong Khai · Vientiane · Vang Vieng private Toyota HiAce GL fleet. Instant WhatsApp quote & BCEL / Thai QR payment ready.",
+    heroDesc: "Nong Khai · Vientiane · Vang Vieng private Toyota HiAce GL fleet (max 10 pax with luggage). Instant WhatsApp quote & Laos BCEL OnePay ready.",
     heroCta: "Request Best Offer →",
-    officeTxt: "🚐 Modern Toyota HiAce GL Fleet · Individual VIP Captain Seats · Large Luggage Space",
+    officeTxt: "🚐 Modern Toyota HiAce GL Fleet · Max 10 Pax with Luggage · VIP Captain Seats",
     secTours: "Our Private Fleet & Popular Routes",
+    secGallery: "Real Van & Interior Photos",
     bookTitle: "Get Your Best Private Van Quote",
     bookSub: "Fill in your 5 trip details below to message our team directly on WhatsApp.",
     lblPickup: "Pick-up Location",
     lblDest: "Destination",
     lblDate: "Travel Date",
-    lblPax: "Number of Passengers",
+    lblPax: "Passengers (Max 10 w/ Luggage)",
     lblTrip: "One-way or Round Trip",
     optOneway: "One-way",
     optRound: "Round trip",
     btnSend: "💬 Request Best Offer on WhatsApp",
     qrHint: "🔍 Tap QR to enlarge",
     qrClose: "Close",
-    bcelT: "💳 Direct Payment via BCEL OnePay / Thai QR / UnionPay (0% Fee)",
-    bcelD: "Scan directly with Lao banking apps (BCEL One), Thai banking apps (Thai QR Payment), UnionPay & KHQR — zero middleman fees.",
+    bcelT: "💳 Direct Payment via Laos BCEL OnePay / LaoQR (0% Fee)",
+    bcelD: "Scan directly with BCEL One (Laos LaoQR) or transfer to our Laos BCEL LAK bank account — zero middleman fees.",
     cards: [
-      { img: "assets/93_minivan/fleet_lineup.jpg", tag: "8-Van Fleet", title: "Nong Khai ↔ Vientiane / Vang Vieng", desc: "Reliable fleet of modern Toyota HiAce GL vans for smooth cross-border transfers.", price: "Ask for best offer", pick: "Nong Khai Border (Thailand)", dest: "Vang Vieng Hotel" },
-      { img: "assets/93_minivan/van_landscape.jpg", tag: "Railway / Airport", title: "Vang Vieng Station / Airport Transfer", desc: "Direct pickup right outside Vang Vieng LCR Railway Station or Vientiane Airport.", price: "Ask for best offer", pick: "Vang Vieng Railway Station", dest: "Vientiane Wattay Airport" },
+      { img: "assets/93_minivan/fleet_lineup.jpg", tag: "8-Van Fleet", title: "Nong Khai ↔ Vientiane / Vang Vieng", desc: "Reliable fleet of 8 modern Toyota HiAce GL vans for smooth cross-border transfers.", price: "Ask for best offer", pick: "Nong Khai Border (Thailand)", dest: "Vang Vieng Hotel" },
+      { img: "assets/93_minivan/van_exterior_7439.jpg", tag: "Railway / Airport", title: "Vang Vieng Station / Airport Transfer", desc: "Clean modern Toyota HiAce GL pickup at Vang Vieng Railway Station or Vientiane Airport.", price: "Ask for best offer", pick: "Vang Vieng Railway Station", dest: "Vientiane Wattay Airport" },
       { img: "assets/93_minivan/seats_vip.jpg", tag: "VIP Captain Seats", title: "Spacious Reclining Cabin & A/C", desc: "Individual two-tone leather seats with wide aisle & cool A/C for families & groups.", price: "Ask for best offer", pick: "Vang Vieng Hotel", dest: "Vang Vieng Day Tour" },
-      { img: "assets/93_minivan/luggage_bay.jpg", tag: "Extra Luggage", title: "Large Rear Trunk + Foldable Seats", desc: "Plenty of space for big suitcases, golf bags & strollers even on long trips.", price: "Ask for best offer", pick: "Vientiane Airport", dest: "Vang Vieng Hotel" }
+      { img: "assets/93_minivan/luggage_bay.jpg", tag: "Max 10 Pax w/ Luggage", title: "Large Rear Trunk (Up to 10 Guests)", desc: "Up to 10 passengers comfortably with big suitcases & foldable rear space.", price: "Ask for best offer", pick: "Vientiane Wattay Airport", dest: "Vang Vieng Hotel" }
+    ],
+    gallery: [
+      { img: "assets/93_minivan/van_exterior_9669.jpg", cap: "New Toyota HiAce GL · Fleet Van #9669" },
+      { img: "assets/93_minivan/van_cockpit_new.jpg", cap: "Clean Factory-Fresh Driver Cockpit" },
+      { img: "assets/93_minivan/van_seats_wide.jpg", cap: "Two-Tone VIP Leather Captain Seats" },
+      { img: "assets/93_minivan/van_aisle_clean.jpg", cap: "Wide Center Aisle & Bright Cabin" }
     ],
     pickBtn: "Get Quote →"
   },
@@ -352,29 +374,36 @@ const I18N = {
     brandSub: "万荣私人商务包车 · 8台丰田海狮直营车队",
     heroPill: "泰老跨境 · 8台丰田海狮直营车队",
     heroTitle: "私享专车 · 畅行老泰山水",
-    heroDesc: "8台全新高顶丰田海狮 GL 车队，承接中老铁路万荣站、万象机场及泰国廊开口岸专车接送，支持银联/BCEL扫码支付。",
+    heroDesc: "8台新款高顶丰田海狮 GL（含行李最多可乘 10 人），承接中老铁路万荣站、万象机场及泰国廊开口岸接送，支持老挝 BCEL 扫码付款。",
     heroCta: "立即获取报价 →",
-    officeTxt: "🚐 全新丰田海狮 GL 车队 · 独立双拼航空座椅 · 超大行李空间",
+    officeTxt: "🚐 新款丰田海狮 GL 车队 · 含行李最多 10 人 · 独立航空座椅",
     secTours: "豪华车队实拍与热门包车线路",
+    secGallery: "更多真实车辆与内饰实拍（点击大图）",
     bookTitle: "填写 5 项行程信息获取包车报价",
     bookSub: "填写上车点、目的地、日期、人数与单双程，一键生成标准询价单发到 WhatsApp。",
     lblPickup: "上车地点",
     lblDest: "目的地",
     lblDate: "出行日期",
-    lblPax: "乘客人数",
+    lblPax: "乘客人数（含行李最多10人）",
     lblTrip: "单程 / 往返",
     optOneway: "单程 (One-way)",
     optRound: "往返 (Round trip)",
     btnSend: "💬 一键发 WhatsApp 获取最优报价",
     qrHint: "🔍 点击放大收款码",
     qrClose: "关闭",
-    bcelT: "💳 支持老挝 BCEL OnePay / 银联 / 泰国银行直扫（零手续费）",
-    bcelD: "支持中国游客银联扫码、泰国银行 Thai QR 与老挝 BCEL 直接付款给车队商户（免平台抽成）。",
+    bcelT: "💳 支持老挝 BCEL OnePay / LaoQR 扫码付款（零手续费）",
+    bcelD: "支持使用老挝 BCEL One 直接扫 LaoQR 码或转账至老挝 BCEL 基普账户，官方直收免平台抽成。",
     cards: [
       { img: "assets/93_minivan/fleet_lineup.jpg", tag: "8台车队直营", title: "泰国廊开 ↔ 万象 / 万荣专车", desc: "8台白色高顶海狮整齐待命，跨境直达无需换乘，团队出行超稳。", price: "咨询最优报价", pick: "Nong Khai Border (Thailand)", dest: "Vang Vieng Hotel" },
-      { img: "assets/93_minivan/van_landscape.jpg", tag: "高铁 / 机场", title: "万荣高铁站 / 万象机场接送", desc: "中老铁路万荣站出站直上专车，或万象瓦岱机场往返点对点接送。", price: "咨询最优报价", pick: "Vang Vieng Railway Station", dest: "Vientiane Wattay Airport" },
+      { img: "assets/93_minivan/van_exterior_7439.jpg", tag: "高铁 / 机场", title: "万荣高铁站 / 万象机场接送", desc: "实拍新款高顶海狮专车接送，中老铁路万荣站或万象瓦岱机场直达酒店。", price: "咨询最优报价", pick: "Vang Vieng Railway Station", dest: "Vientiane Wattay Airport" },
       { img: "assets/93_minivan/seats_vip.jpg", tag: "VIP 独立座椅", title: "宽敞真皮独立座椅 · 冷气充足", desc: "双拼色独立靠背航空座椅与宽敞过道，长途坐着不累。", price: "咨询最优报价", pick: "Vang Vieng Hotel", dest: "Vang Vieng Full-Day Tour" },
-      { img: "assets/93_minivan/luggage_bay.jpg", tag: "超大行李舱", title: "超宽后备箱 · 大件行李无忧", desc: "折叠后排可装多个大尺寸行李箱，带老人小孩或多人出游首选。", price: "咨询最优报价", pick: "Vientiane Wattay Airport", dest: "Vang Vieng Hotel" }
+      { img: "assets/93_minivan/luggage_bay.jpg", tag: "含行李最多10人", title: "超宽后备箱 · 最多乘10位客人", desc: "最多可接待 10 位含大件行李乘客，折叠后排灵活宽敞。", price: "咨询最优报价", pick: "Vientiane Wattay Airport", dest: "Vang Vieng Hotel" }
+    ],
+    gallery: [
+      { img: "assets/93_minivan/van_exterior_9669.jpg", cap: "新款高顶丰田海狮外观实拍 (#9669)" },
+      { img: "assets/93_minivan/van_cockpit_new.jpg", cap: "带原厂保护膜崭新驾驶舱" },
+      { img: "assets/93_minivan/van_seats_wide.jpg", cap: "全排双拼色 VIP 真皮座椅" },
+      { img: "assets/93_minivan/van_aisle_clean.jpg", cap: "宽敞洁净车内过道实拍" }
     ],
     pickBtn: "获取报价 →"
   },
@@ -382,29 +411,36 @@ const I18N = {
     brandSub: "รถตู้ส่วนตัววังเวียง · กองทัพรถตู้ VIP 8 คัน",
     heroPill: "รถตู้ VIP ส่วนตัว ไทย–ลาว (8 คัน)",
     heroTitle: "เดินทางส่วนตัว สบายทุกเส้นทาง",
-    heroDesc: "รถตู้ Toyota HiAce GL รุ่นใหม่ 8 คัน รับส่ง หนองคาย · เวียงจันทน์ · วังเวียง พร้อมรองรับสแกนจ่าย Thai QR ผ่านแอปธนาคารไทยได้ทันที",
+    heroDesc: "รถตู้ Toyota HiAce GL รุ่นใหม่ 8 คัน (รองรับสูงสุด 10 ท่านพร้อมกระเป๋า) รับส่ง หนองคาย · เวียงจันทน์ · วังเวียง ชำระผ่าน BCEL OnePay ลาวได้ทันที",
     heroCta: "ขอราคาเลย →",
-    officeTxt: "🚐 รถตู้ Toyota HiAce GL แอร์เย็น · เบาะ VIP นั่งสบาย · จุกระเป๋าได้เยอะ",
+    officeTxt: "🚐 รถตู้ Toyota HiAce GL · รองรับสูงสุด 10 ท่านพร้อมสัมภาระ · เบาะ VIP",
     secTours: "รถตู้จริงของเราและเส้นทางยอดนิยม",
+    secGallery: "ภาพรถจริงและห้องโดยสารเพิ่มเติม (แตะดูภาพใหญ่)",
     bookTitle: "กรอกข้อมูล 5 ข้อเพื่อขอราคาที่ดีที่สุด",
     bookSub: "เลือกจุดรับ จุดส่ง วันเดินทาง จำนวนผู้โดยสาร และเที่ยวเดียว/ไป-กลับ เพื่อส่งเข้า WhatsApp ทันที",
     lblPickup: "จุดรับ",
     lblDest: "จุดส่ง / ปลายทาง",
     lblDate: "วันเดินทาง",
-    lblPax: "จำนวนผู้โดยสาร",
+    lblPax: "จำนวนผู้โดยสาร (สูงสุด 10 ท่านพร้อมกระเป๋า)",
     lblTrip: "เที่ยวเดียว หรือ ไป-กลับ",
     optOneway: "เที่ยวเดียว (One-way)",
     optRound: "ไป-กลับ (Round trip)",
     btnSend: "💬 ส่งข้อมูลขอราคาทาง WhatsApp",
     qrHint: "🔍 แตะเพื่อขยาย QR",
     qrClose: "ปิด",
-    bcelT: "💳 สแกนจ่ายง่ายผ่านแอปธนาคารไทย (Thai QR) หรือ BCEL (ค่าธรรมเนียม 0%)",
-    bcelD: "สแกนจ่ายข้ามประเทศผ่าน Thai QR Payment, BCEL OnePay และ UnionPay เข้าบัญชีผู้ให้บริการโดยตรง ไม่เสียค่าธรรมเนียมกลาง",
+    bcelT: "💳 ชำระเงินตรงผ่าน BCEL OnePay / LaoQR (บัญชีลาว · ค่าธรรมเนียม 0%)",
+    bcelD: "สแกนจ่ายผ่านแอป BCEL One (LaoQR) หรือโอนเข้าบัญชีธนาคารลาว BCEL (LAK) โดยตรง ไม่มีค่าธรรมเนียมกลาง",
     cards: [
       { img: "assets/93_minivan/fleet_lineup.jpg", tag: "รถตู้ทีมงาน 8 คัน", title: "หนองคาย ↔ เวียงจันทน์ / วังเวียง", desc: "รถตู้ Toyota HiAce GL สภาพใหม่เอี่ยม 8 คัน พร้อมให้บริการแบบส่วนตัว", price: "สอบถามราคาพิเศษ", pick: "Nong Khai Border (Thailand)", dest: "Vang Vieng Hotel" },
-      { img: "assets/93_minivan/van_landscape.jpg", tag: "รถไฟ / สนามบิน", title: "รับส่งสถานีรถไฟวังเวียง / สนามบิน", desc: "รับส่งตรงเวลาจากสถานีรถไฟความเร็วสูงลาว–จีน และสนามบินวัดไต", price: "สอบถามราคาพิเศษ", pick: "Vang Vieng Railway Station", dest: "Vientiane Wattay Airport" },
+      { img: "assets/93_minivan/van_exterior_7439.jpg", tag: "รถไฟ / สนามบิน", title: "รับส่งสถานีรถไฟวังเวียง / สนามบิน", desc: "รถตู้ Toyota HiAce GL รับส่งตรงเวลาจากสถานีรถไฟและสนามบินวัดไต", price: "สอบถามราคาพิเศษ", pick: "Vang Vieng Railway Station", dest: "Vientiane Wattay Airport" },
       { img: "assets/93_minivan/seats_vip.jpg", tag: "เบาะ VIP นั่งสบาย", title: "ห้องโดยสารกว้าง เบาะแยกเอนนอนได้", desc: "ภายในสะอาดเอี่ยม แอร์เย็นทั่วคัน เดินทางเป็นครอบครัวหรือกลุ่มเพื่อนสบายสุดๆ", price: "สอบถามราคาพิเศษ", pick: "Vang Vieng Hotel", dest: "Vang Vieng Day Tour" },
-      { img: "assets/93_minivan/luggage_bay.jpg", tag: "พื้นที่เก็บสัมภาระใหญ่", title: "จุกระเป๋าเดินทางใบใหญ่ได้สบาย", desc: "เบาะหลังพับเก็บได้ เพิ่มพื้นที่วางกระเป๋าเดินทางได้หลายใบ", price: "สอบถามราคาพิเศษ", pick: "Vientiane Wattay Airport", dest: "Vang Vieng Hotel" }
+      { img: "assets/93_minivan/luggage_bay.jpg", tag: "สูงสุด 10 ท่านพร้อมกระเป๋า", title: "พื้นที่เก็บสัมภาระใหญ่ (สูงสุด 10 ท่าน)", desc: "รองรับผู้โดยสารพร้อมกระเป๋าเดินทางใบใหญ่ได้สูงสุด 10 ท่านอย่างสะดวกสบาย", price: "สอบถามราคาพิเศษ", pick: "Vientiane Wattay Airport", dest: "Vang Vieng Hotel" }
+    ],
+    gallery: [
+      { img: "assets/93_minivan/van_exterior_9669.jpg", cap: "รถตู้ Toyota HiAce GL ทะเบียน 9669" },
+      { img: "assets/93_minivan/van_cockpit_new.jpg", cap: "ห้องคนขับสภาพใหม่เอี่ยมสะอาดสะอ้าน" },
+      { img: "assets/93_minivan/van_seats_wide.jpg", cap: "เบาะหนัง VIP แยกนั่งสบายทุกแถว" },
+      { img: "assets/93_minivan/van_aisle_clean.jpg", cap: "ทางเดินกลางกว้างขวาง แอร์เย็นทั่วคัน" }
     ],
     pickBtn: "ขอราคา →"
   },
@@ -412,29 +448,36 @@ const I18N = {
     brandSub: "방비엥 프라이빗 미니밴 · VIP 차량 8대 보유 직영",
     heroPill: "태국 · 라오스 프라이빗 밴 직영",
     heroTitle: "프라이빗하게 즐기는 라오스 여행",
-    heroDesc: "최신 도요타 하이에이스 GL 8대 직영! 방비엥 기차역·비엔티안 공항·태국 농카이 국경 픽업 및 BCEL/유니온페이 QR 결제 지원.",
+    heroDesc: "최신 도요타 하이에이스 GL 8대 직영 (수하물 포함 최대 10인 탑승)! 방비엥 기차역·비엔티안 공항·국경 픽업 및 라오스 BCEL OnePay 결제 지원.",
     heroCta: "견적 문의하기 →",
-    officeTxt: "🚐 도요타 하이에이스 GL 프라이빗 밴 · 독립 VIP 가죽 시트 · 넉넉한 트렁크",
+    officeTxt: "🚐 도요타 하이에이스 GL 직영 · 수하물 포함 최대 10인 · VIP 가죽 시트",
     secTours: "실제 보유 차량 & 인기 노선",
+    secGallery: "실제 차량 외관 및 실내 사진 (클릭 시 확대)",
     bookTitle: "5가지 정보 입력 후 맞춤 견적 받기",
     bookSub: "출발지, 목적지, 날짜, 인원, 편도/왕복 여부를 입력하면 WhatsApp으로 바로 전송됩니다.",
     lblPickup: "출발지 (픽업 장소)",
     lblDest: "목적지",
     lblDate: "이용 날짜",
-    lblPax: "탑승 인원",
+    lblPax: "탑승 인원 (수하물 포함 최대 10명)",
     lblTrip: "편도 / 왕복",
     optOneway: "편도 (One-way)",
     optRound: "왕복 (Round trip)",
     btnSend: "💬 WhatsApp으로 견적 요청하기",
     qrHint: "🔍 QR 크게 보기",
     qrClose: "닫기",
-    bcelT: "💳 BCEL OnePay / Thai QR / UnionPay 직접 결제 지원 (수수료 0%)",
-    bcelD: "라오스 BCEL 은행, 태국 은행 앱(Thai QR) 및 유니온페이 QR 스캔으로 수수료 없이 바로 결제할 수 있습니다.",
+    bcelT: "💳 라오스 BCEL OnePay / LaoQR 직접 결제 (수수료 0%)",
+    bcelD: "라오스 BCEL One 앱(LaoQR) 스캔 또는 라오스 BCEL 낍(LAK) 계좌로 수수료 없이 바로 결제하세요.",
     cards: [
       { img: "assets/93_minivan/fleet_lineup.jpg", tag: "8대 직영 차고지", title: "농카이 국경 ↔ 비엔티안 / 방비엥", desc: "최신 도요타 하이에이스 GL 8대 보유로 가족·단체 여행도 넉넉하게 이동합니다.", price: "맞춤 견적 문의", pick: "Nong Khai Border (Thailand)", dest: "Vang Vieng Hotel" },
-      { img: "assets/93_minivan/van_landscape.jpg", tag: "기차역 / 공항", title: "방비엥 기차역 / 비엔티안 공항 픽업", desc: "라오스-중국 고속철도 방비엥역 및 왓타이 공항 맞춤 단독 픽업.", price: "맞춤 견적 문의", pick: "Vang Vieng Railway Station", dest: "Vientiane Wattay Airport" },
+      { img: "assets/93_minivan/van_exterior_7439.jpg", tag: "기차역 / 공항", title: "방비엥 기차역 / 비엔티안 공항 픽업", desc: "신형 도요타 하이에이스 GL 차량으로 기차역 및 공항 단독 픽업.", price: "맞춤 견적 문의", pick: "Vang Vieng Railway Station", dest: "Vientiane Wattay Airport" },
       { img: "assets/93_minivan/seats_vip.jpg", tag: "VIP 독립 시트", title: "넓고 쾌적한 투톤 가죽 리클라이닝 시트", desc: "장거리 이동에도 피로감이 적은 넓은 레그룸과 빵빵한 에어컨 완비.", price: "맞춤 견적 문의", pick: "Vang Vieng Hotel", dest: "Vang Vieng Day Tour" },
-      { img: "assets/93_minivan/luggage_bay.jpg", tag: "대형 트렁크", title: "대형 캐리어 다수 적재 가능한 트렁크", desc: "골프백 및 대형 캐리어도 거뜬하게 수납 가능한 폴딩 시트 구조.", price: "맞춤 견적 문의", pick: "Vientiane Wattay Airport", dest: "Vang Vieng Hotel" }
+      { img: "assets/93_minivan/luggage_bay.jpg", tag: "수하물 포함 최대 10인", title: "대형 트렁크 (최대 10인 탑승)", desc: "큰 캐리어 포함 최대 10명까지 여유롭게 탑승 가능한 폴딩 시트 구조.", price: "맞춤 견적 문의", pick: "Vientiane Wattay Airport", dest: "Vang Vieng Hotel" }
+    ],
+    gallery: [
+      { img: "assets/93_minivan/van_exterior_9669.jpg", cap: "신형 도요타 하이에이스 GL (#9669)" },
+      { img: "assets/93_minivan/van_cockpit_new.jpg", cap: "신차 컨디션 운전석 & 대시보드" },
+      { img: "assets/93_minivan/van_seats_wide.jpg", cap: "투톤 VIP 가죽 시트 전체 실내" },
+      { img: "assets/93_minivan/van_aisle_clean.jpg", cap: "넓은 중앙 통로 및 쾌적한 객실" }
     ],
     pickBtn: "견적 요청 →"
   },
@@ -442,29 +485,36 @@ const I18N = {
     brandSub: "ລົດຕູ້ສ່ວນຕົວວັງວຽງ · ທີມລົດ VIP 8 ຄັນ",
     heroPill: "ລົດຕູ້ VIP ສ່ວນຕົວ ໄທ–ລາວ (8 ຄັນ)",
     heroTitle: "ການເດີນທາງສ່ວນຕົວທີ່ສະດວກສະບາຍ",
-    heroDesc: "ລົດຕູ້ Toyota HiAce GL ໃໝ່ 8 ຄັນ ບໍລິການຮັບສົ່ງ ໜອງຄາຍ · ວຽງຈັນ · ວັງວຽງ ພ້ອມຮອງຮັບ BCEL OnePay / Thai QR.",
+    heroDesc: "ລົດຕູ້ Toyota HiAce GL ໃໝ່ 8 ຄັນ (ຮອງຮັບສູງສຸດ 10 ທ່ານພ້ອມກະເປົ໋າ) ບໍລິການ ໜອງຄາຍ · ວຽງຈັນ · ວັງວຽງ ພ້ອມ BCEL OnePay ລາວ.",
     heroCta: "ຂໍລາຄາດຽວນີ້ →",
-    officeTxt: "🚐 ລົດຕູ້ Toyota HiAce GL ແອເຢັນ · ເບາະ VIP ນັ່ງສະບາຍ · ບ່ອນໄວ້ກະເປົ໋າກວ້າງຂວາງ",
+    officeTxt: "🚐 ລົດຕູ້ Toyota HiAce GL · ສູງສຸດ 10 ທ່ານພ້ອມກະເປົ໋າ · ເບາະ VIP",
     secTours: "ຮູບພາບລົດຕົວຈິງ ແລະ ເສັ້ນທາງຍອດນິຍົມ",
+    secGallery: "ຮູບພາບລົດ ແລະ ພາຍໃນລົດຕົວຈິງ (ກົດເພື່ອຂະຫຍາຍ)",
     bookTitle: "ປ້ອນຂໍ້ມູນ 5 ຢ່າງເພື່ອຂໍລາຄາທີ່ດີທີ່ສຸດ",
     bookSub: "ລະບຸຈຸດຮັບ ຈຸດສົ່ງ ວັນທີ ຈຳນວນຜູ້ໂດຍສານ ແລະ ຖ້ຽວດຽວ/ໄປ-ກັບ ເພື່ອສົ່ງເຂົ້າ WhatsApp ທັນທີ",
     lblPickup: "ຈຸດຮັບ",
     lblDest: "ປາຍທາງ",
     lblDate: "ວັນທີເດີນທາງ",
-    lblPax: "ຈຳນວນຜູ້ໂດຍສານ",
+    lblPax: "ຜູ້ໂດຍສານ (ສູງສຸດ 10 ທ່ານພ້ອມກະເປົ໋າ)",
     lblTrip: "ຖ້ຽວດຽວ ຫຼື ໄປ-ກັບ",
     optOneway: "ຖ້ຽວດຽວ (One-way)",
     optRound: "ໄປ-ກັບ (Round trip)",
     btnSend: "💬 ສົ່ງຂໍ້ມູນຂໍລາຄາຜ່ານ WhatsApp",
     qrHint: "🔍 ກົດເພື່ອຂະຫຍາຍ QR",
     qrClose: "ປິດ",
-    bcelT: "💳 ຮອງຮັບການຊຳລະຜ່ານ BCEL OnePay / Thai QR / UnionPay (ບໍ່ມີຄ່າທຳນຽມ)",
-    bcelD: "ສະແກນຈ່າຍໂດຍກົງຜ່ານ BCEL One, ແອັບທະນາຄານໄທ, UnionPay ແລະ KHQR ບໍ່ມີຄ່າບໍລິການເພີ່ມ.",
+    bcelT: "💳 ຊຳລະໂດຍກົງຜ່ານ BCEL OnePay / LaoQR ລາວ (ບໍ່ມີຄ່າທຳນຽມ)",
+    bcelD: "ສະແກນຈ່າຍໂດຍກົງຜ່ານ BCEL One (LaoQR) ຫຼື ໂອນເຂົ້າບັນຊີທະນາຄານການຄ້າລາວ BCEL (LAK) ໂດຍກົງ.",
     cards: [
       { img: "assets/93_minivan/fleet_lineup.jpg", tag: "ທີມລົດ 8 ຄັນ", title: "ໜອງຄາຍ ↔ ວຽງຈັນ / ວັງວຽງ", desc: "ລົດຕູ້ Toyota HiAce GL ສະພາບໃໝ່ 8 ຄັນ ພ້ອມໃຫ້ບໍລິການສ່ວນຕົວ", price: "ສອບຖາມລາຄາພິເສດ", pick: "Nong Khai Border (Thailand)", dest: "Vang Vieng Hotel" },
-      { img: "assets/93_minivan/van_landscape.jpg", tag: "ສະຖານີລົດໄຟ/ສະໜາມບິນ", title: "ຮັບສົ່ງສະຖານີລົດໄຟວັງວຽງ / ສະໜາມບິນ", desc: "ຮັບສົ່ງກົງເວລາຈາກສະຖານີລົດໄຟລາວ–ຈີນ ແລະ ສະໜາມບິນວັດໄຕ", price: "ສອບຖາມລາຄາພິເສດ", pick: "Vang Vieng Railway Station", dest: "Vientiane Wattay Airport" },
+      { img: "assets/93_minivan/van_exterior_7439.jpg", tag: "ສະຖານີລົດໄຟ/ສະໜາມບິນ", title: "ຮັບສົ່ງສະຖານີລົດໄຟວັງວຽງ / ສະໜາມບິນ", desc: "ຮັບສົ່ງກົງເວລາຈາກສະຖານີລົດໄຟລາວ–ຈີນ ແລະ ສະໜາມບິນວັດໄຕ", price: "ສອບຖາມລາຄາພິເສດ", pick: "Vang Vieng Railway Station", dest: "Vientiane Wattay Airport" },
       { img: "assets/93_minivan/seats_vip.jpg", tag: "ເບາະ VIP ນັ່ງສະບາຍ", title: "ພາຍໃນກວ້າງຂວາງ ເບາະແຍກປັບນອນໄດ້", desc: "ສະອາດແອເຢັນທົ່ວຄັນ ເໝາະສຳລັບຄອບຄົວ ແລະ ກຸ່ມເພື່ອນ", price: "ສອບຖາມລາຄາພິເສດ", pick: "Vang Vieng Hotel", dest: "Vang Vieng Day Tour" },
-      { img: "assets/93_minivan/luggage_bay.jpg", tag: "ບ່ອນໄວ້ກະເປົ໋າໃຫຍ່", title: "ໃສ່ກະເປົ໋າເດີນທາງໃບໃຫຍ່ໄດ້ຫຼາຍໃບ", desc: "ເບາະຫຼັງພັບເກັບໄດ້ ເພີ່ມພື້ນທີ່ເກັບສຳພາລະໄດ້ຢ່າງສະດວກ", price: "ສອບຖາມລາຄາພິເສດ", pick: "Vientiane Wattay Airport", dest: "Vang Vieng Hotel" }
+      { img: "assets/93_minivan/luggage_bay.jpg", tag: "ສູງສຸດ 10 ທ່ານພ້ອມກະເປົ໋າ", title: "ບ່ອນໄວ້ກະເປົ໋າໃຫຍ່ (ສູງສຸດ 10 ຄົນ)", desc: "ຮອງຮັບຜູ້ໂດຍສານພ້ອມກະເປົ໋າເດີນທາງໄດ້ສູງສຸດ 10 ທ່ານຢ່າງສະດວກ", price: "ສອບຖາມລາຄາພິເສດ", pick: "Vientiane Wattay Airport", dest: "Vang Vieng Hotel" }
+    ],
+    gallery: [
+      { img: "assets/93_minivan/van_exterior_9669.jpg", cap: "ລົດຕູ້ Toyota HiAce GL ທະບຽນ 9669" },
+      { img: "assets/93_minivan/van_cockpit_new.jpg", cap: "ຫ້ອງຄົນຂັບສະພາບໃໝ່ສະອາດ" },
+      { img: "assets/93_minivan/van_seats_wide.jpg", cap: "ເບາະໜັງ VIP ນັ່ງສະບາຍທຸກແຖວ" },
+      { img: "assets/93_minivan/van_aisle_clean.jpg", cap: "ທາງຍ່າງກາງກວ້າງຂວາງ ແອເຢັນ" }
     ],
     pickBtn: "ຂໍລາຄາ →"
   }
@@ -481,11 +531,23 @@ document.addEventListener('click', function(e) {
   }
 });
 
-function openQrModal() {
+function openImgModal(src, caption) {
+  document.getElementById('modal-img').src = src;
+  document.getElementById('modal-cap').textContent = caption || '';
   document.getElementById('qr-modal').classList.add('open');
+}
+function openQrModal() {
+  openImgModal('assets/93_minivan/bcel_qr_clean.jpg', 'VANGVIENG PRIVATE VAN · BCEL 140120000118056001 (LAK)');
 }
 function closeQrModal() {
   document.getElementById('qr-modal').classList.remove('open');
+}
+
+function clampPax(el) {
+  let v = parseInt(el.value, 10);
+  if (isNaN(v)) return;
+  if (v > 10) el.value = 10;
+  if (v < 1) el.value = 1;
 }
 
 function renderCards(lang) {
@@ -504,6 +566,18 @@ function renderCards(lang) {
       </div>
     </div>
   `).join('');
+
+  document.getElementById('gallery-grid').innerHTML = data.gallery.map((g, idx) => `
+    <div class="g-card" onclick="openGallery(${idx})">
+      <img src="${g.img}" alt="${g.cap}">
+      <div class="g-cap">${g.cap}</div>
+    </div>
+  `).join('');
+}
+
+function openGallery(idx) {
+  const g = I18N[curLang].gallery[idx];
+  if (g) openImgModal(g.img, g.cap);
 }
 
 function setLang(lang, shortLbl) {
@@ -523,6 +597,7 @@ function setLang(lang, shortLbl) {
   document.getElementById('hero-cta').textContent = d.heroCta;
   document.getElementById('office-txt').textContent = d.officeTxt;
   document.getElementById('sec-tours').textContent = d.secTours;
+  document.getElementById('sec-gallery').textContent = d.secGallery;
   document.getElementById('book-title').textContent = d.bookTitle;
   document.getElementById('book-sub').textContent = d.bookSub;
   document.getElementById('lbl-pickup').textContent = d.lblPickup;
@@ -551,9 +626,11 @@ function sendBooking() {
   const pickup = document.getElementById('inp-pickup').value || 'Vang Vieng';
   const dest = document.getElementById('inp-dest').value || 'Nong Khai';
   const dt = document.getElementById('inp-date').value || '2026-12-12';
-  const pax = document.getElementById('inp-pax').value || '6';
+  let pax = parseInt(document.getElementById('inp-pax').value || '6', 10);
+  if (isNaN(pax) || pax < 1) pax = 1;
+  if (pax > 10) pax = 10;
   const trip = document.getElementById('sel-trip').value;
-  const msg = `Hello Benjamin Transportation! Quote Request:\n• Pick-up location: ${pickup}\n• Destination: ${dest}\n• Travel date: ${dt}\n• Passengers: ${pax}\n• Trip type: ${trip}\n• Guest Language: ${LANG_NAMES[curLang]}`;
+  const msg = `Hello Benjamin Transportation! Quote Request:\n• Pick-up location: ${pickup}\n• Destination: ${dest}\n• Travel date: ${dt}\n• Passengers: ${pax} (Max 10 w/ luggage)\n• Trip type: ${trip}\n• Guest Language: ${LANG_NAMES[curLang]}`;
   window.location.href = 'https://wa.me/8562097696976?text=' + encodeURIComponent(msg);
 }
 
