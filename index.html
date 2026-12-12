@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Benjamin Transportation | Laos Private Van Tours (laosprivatevantours.com)</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f2942'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial,sans-serif' font-weight='900' font-size='28' fill='%23ffffff'%3EBT%3C/text%3E%3C/svg%3E">
-<meta name="description" content="Private VIP Toyota HiAce GL 8-van fleet (max 10 pax with luggage) for Nong Khai border, Vientiane Airport & Vang Vieng transfers. Instant WhatsApp quote & Laos BCEL OnePay payment.">
+<meta name="description" content="Private VIP Toyota HiAce GL 8-van fleet (max 10 pax with luggage) plus Train Tickets, Hot Air Balloon, Paramotor, Zipline &amp; Kayaking bookings in Vang Vieng. Instant WhatsApp quote &amp; Laos BCEL OnePay.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://laosprivatevantours.com/">
 <meta property="og:title" content="Benjamin Transportation | Laos Private Van Tours">
@@ -256,6 +256,9 @@
   <h2 class="sec-title" id="sec-tours">Our Private Fleet &amp; Popular Routes</h2>
   <div class="grid" id="tours-grid"></div>
 
+  <h2 class="sec-title" id="sec-activities">Train Tickets &amp; Vang Vieng Activities Available</h2>
+  <div class="grid" id="activities-grid"></div>
+
   <div class="gallery-sec">
     <h2 class="sec-title" id="sec-gallery">Real Van &amp; Interior Photos</h2>
     <div class="gallery-grid" id="gallery-grid"></div>
@@ -263,8 +266,19 @@
 
   <div class="book-panel" id="book-box">
     <h2 style="margin:0 0 4px;font-size:19px;" id="book-title">Get Your Best Private Van Quote</h2>
-    <p style="margin:0;font-size:13px;color:#475569;" id="book-sub">Fill in your 5 trip details below to message our team directly on WhatsApp.</p>
+    <p style="margin:0;font-size:13px;color:#475569;" id="book-sub">Fill in your details below to message our team directly on WhatsApp.</p>
     <div class="book-grid">
+      <div class="field">
+        <label id="lbl-service">Service / Activity</label>
+        <select id="sel-service">
+          <option value="Private Minivan Transfer" id="opt-svc-van">Private Minivan Transfer</option>
+          <option value="Train Tickets Booking" id="opt-svc-train">Train Tickets Booking</option>
+          <option value="Hot Air Balloon Booking" id="opt-svc-balloon">Hot Air Balloon Booking</option>
+          <option value="Paramotor Booking" id="opt-svc-paramotor">Paramotor Booking</option>
+          <option value="Zipline Booking" id="opt-svc-zipline">Zipline Booking</option>
+          <option value="Kayaking Booking" id="opt-svc-kayak">Kayaking Booking</option>
+        </select>
+      </div>
       <div class="field">
         <label id="lbl-pickup">Pick-up Location</label>
         <input type="text" id="inp-pickup" value="Vang Vieng Railway Station" />
@@ -341,9 +355,12 @@ const I18N = {
     heroCta: "Request Best Offer →",
     officeTxt: "🚐 Modern Toyota HiAce GL Fleet · Max 10 Pax with Luggage · VIP Captain Seats",
     secTours: "Our Private Fleet & Popular Routes",
+    secActivities: "Train Tickets & Vang Vieng Activities Available",
     secGallery: "Real Van & Interior Photos",
-    bookTitle: "Get Your Best Private Van Quote",
-    bookSub: "Fill in your 5 trip details below to message our team directly on WhatsApp.",
+    bookTitle: "Get Your Best Quote & Booking",
+    bookSub: "Select your service & trip details below to message our team directly on WhatsApp.",
+    lblService: "Service / Activity",
+    svcOpts: ["Private Minivan Transfer", "Train Tickets Booking", "Hot Air Balloon Booking", "Paramotor Booking", "Zipline Booking", "Kayaking Booking"],
     lblPickup: "Pick-up Location",
     lblDest: "Destination",
     lblDate: "Travel Date",
@@ -368,7 +385,15 @@ const I18N = {
       { img: "assets/93_minivan/van_seats_wide.jpg", cap: "Two-Tone VIP Leather Captain Seats" },
       { img: "assets/93_minivan/van_aisle_clean.jpg", cap: "Wide Center Aisle & Bright Cabin" }
     ],
-    pickBtn: "Get Quote →"
+    pickBtn: "Get Quote →",
+    actBtn: "Book Now →",
+    activities: [
+      { img: "assets/93_minivan/act_train.jpg", tag: "Train Tickets", title: "Laos–China Railway Train Tickets", desc: "Fast booking assistance for Vang Vieng ↔ Vientiane & Luang Prabang high-speed train tickets with station pickup.", price: "Ask for best offer", pick: "Vang Vieng Hotel", dest: "Vientiane / Luang Prabang (LCR Train)", svcVal: "Train Tickets Booking" },
+      { img: "assets/93_minivan/act_balloon.jpg", tag: "Hot Air Balloon", title: "Vang Vieng Hot Air Balloon Flight", desc: "Unforgettable sunrise & sunset hot air balloon rides soaring above the iconic Vang Vieng limestone mountains.", price: "Ask for best offer", pick: "Vang Vieng Hotel", dest: "Hot Air Balloon Launch Site", svcVal: "Hot Air Balloon Booking" },
+      { img: "assets/93_minivan/act_paramotor.jpg", tag: "Paramotor", title: "Vang Vieng Paramotor Sky Tour", desc: "Thrilling tandem paramotor flights with experienced pilots for sweeping aerial views over rivers and cliffs.", price: "Ask for best offer", pick: "Vang Vieng Hotel", dest: "Vang Vieng Paramotor Airfield", svcVal: "Paramotor Booking" },
+      { img: "assets/93_minivan/act_zipline.jpg", tag: "Zipline", title: "Vang Vieng Jungle & Cliff Zipline", desc: "Exciting treetop zipline courses across emerald forest valleys and dramatic karst viewpoints in Vang Vieng.", price: "Ask for best offer", pick: "Vang Vieng Hotel", dest: "Vang Vieng Zipline Park", svcVal: "Zipline Booking" },
+      { img: "assets/93_minivan/act_kayak.jpg", tag: "Kayaking", title: "Nam Song River Kayaking Tour", desc: "Scenic guided kayaking along the Nam Song River with hotel transfer and riverside mountain scenery.", price: "Ask for best offer", pick: "Vang Vieng Hotel", dest: "Nam Song River Kayaking", svcVal: "Kayaking Booking" }
+    ]
   },
   zh: {
     brandSub: "万荣私人商务包车 · 8台丰田海狮直营车队",
@@ -378,9 +403,12 @@ const I18N = {
     heroCta: "立即获取报价 →",
     officeTxt: "🚐 新款丰田海狮 GL 车队 · 含行李最多 10 人 · 独立航空座椅",
     secTours: "豪华车队实拍与热门包车线路",
+    secActivities: "中老铁路火车票与万荣热门玩乐预订",
     secGallery: "更多真实车辆与内饰实拍（点击大图）",
-    bookTitle: "填写 5 项行程信息获取包车报价",
-    bookSub: "填写上车点、目的地、日期、人数与单双程，一键生成标准询价单发到 WhatsApp。",
+    bookTitle: "填写需求获取最优报价与预订",
+    bookSub: "选择要预订的包车、火车票或玩乐项目，一键生成询价单直发 WhatsApp。",
+    lblService: "预订项目 / 服务类型",
+    svcOpts: ["私人商务包车 (Minivan)", "中老铁路火车票预订", "万荣热气球预订", "万荣动力伞预订", "万荣丛林飞跃滑索", "南松河皮划艇漂流"],
     lblPickup: "上车地点",
     lblDest: "目的地",
     lblDate: "出行日期",
@@ -405,7 +433,15 @@ const I18N = {
       { img: "assets/93_minivan/van_seats_wide.jpg", cap: "全排双拼色 VIP 真皮座椅" },
       { img: "assets/93_minivan/van_aisle_clean.jpg", cap: "宽敞洁净车内过道实拍" }
     ],
-    pickBtn: "获取报价 →"
+    pickBtn: "获取报价 →",
+    actBtn: "立即预订 →",
+    activities: [
+      { img: "assets/93_minivan/act_train.jpg", tag: "火车票代订", title: "中老铁路动车票预订服务", desc: "协助预订万荣往返万象、琅勃拉邦等中老铁路高铁票，可搭配专车接送站，省心不排队。", price: "咨询最优报价", pick: "Vang Vieng Hotel", dest: "Vientiane / Luang Prabang (LCR Train)", svcVal: "Train Tickets Booking" },
+      { img: "assets/93_minivan/act_balloon.jpg", tag: "万荣热气球", title: "万荣日出 / 日落热气球飞行", desc: "乘坐热气球腾空而起，在高空俯瞰万荣喀斯特峰林与晨雾绝景，含当地接送。", price: "咨询最优报价", pick: "Vang Vieng Hotel", dest: "Hot Air Balloon Launch Site", svcVal: "Hot Air Balloon Booking" },
+      { img: "assets/93_minivan/act_paramotor.jpg", tag: "动力伞飞行", title: "万荣双人动力伞低空观光", desc: "由经验丰富的持证飞手带飞，迎着山风掠过南松河谷与田野，安全又震撼。", price: "咨询最优报价", pick: "Vang Vieng Hotel", dest: "Vang Vieng Paramotor Airfield", svcVal: "Paramotor Booking" },
+      { img: "assets/93_minivan/act_zipline.jpg", tag: "丛林滑索", title: "万荣喀斯特森林高空滑索", desc: "穿梭在热带绿林与石灰岩山谷间的刺激高空滑索体验，可搭配半日或一日游。", price: "咨询最优报价", pick: "Vang Vieng Hotel", dest: "Vang Vieng Zipline Park", svcVal: "Zipline Booking" },
+      { img: "assets/93_minivan/act_kayak.jpg", tag: "南松河漂流", title: "万荣南松河皮划艇观光", desc: "泛舟清澈平缓的南松河，沿途欣赏万荣田园山水画卷，适合情侣、亲子与朋友同行。", price: "咨询最优报价", pick: "Vang Vieng Hotel", dest: "Nam Song River Kayaking", svcVal: "Kayaking Booking" }
+    ]
   },
   th: {
     brandSub: "รถตู้ส่วนตัววังเวียง · กองทัพรถตู้ VIP 8 คัน",
@@ -415,9 +451,12 @@ const I18N = {
     heroCta: "ขอราคาเลย →",
     officeTxt: "🚐 รถตู้ Toyota HiAce GL · รองรับสูงสุด 10 ท่านพร้อมสัมภาระ · เบาะ VIP",
     secTours: "รถตู้จริงของเราและเส้นทางยอดนิยม",
+    secActivities: "บริการจองตั๋วรถไฟและกิจกรรมท่องเที่ยววังเวียง",
     secGallery: "ภาพรถจริงและห้องโดยสารเพิ่มเติม (แตะดูภาพใหญ่)",
-    bookTitle: "กรอกข้อมูล 5 ข้อเพื่อขอราคาที่ดีที่สุด",
-    bookSub: "เลือกจุดรับ จุดส่ง วันเดินทาง จำนวนผู้โดยสาร และเที่ยวเดียว/ไป-กลับ เพื่อส่งเข้า WhatsApp ทันที",
+    bookTitle: "กรอกรายละเอียดเพื่อขอราคาและจองบริการ",
+    bookSub: "เลือกบริการ จุดรับ จุดส่ง วันเดินทาง และจำนวนผู้โดยสาร เพื่อส่งเข้า WhatsApp ทันที",
+    lblService: "บริการ / กิจกรรมที่ต้องการจอง",
+    svcOpts: ["รถตู้ส่วนตัว (Private Minivan)", "จองตั๋วรถไฟลาว–จีน", "จองบอลลูนลมร้อน", "จองพารามอเตอร์", "จองซิปไลน์ผจญภัย", "จองพายเรือคายัค"],
     lblPickup: "จุดรับ",
     lblDest: "จุดส่ง / ปลายทาง",
     lblDate: "วันเดินทาง",
@@ -442,7 +481,15 @@ const I18N = {
       { img: "assets/93_minivan/van_seats_wide.jpg", cap: "เบาะหนัง VIP แยกนั่งสบายทุกแถว" },
       { img: "assets/93_minivan/van_aisle_clean.jpg", cap: "ทางเดินกลางกว้างขวาง แอร์เย็นทั่วคัน" }
     ],
-    pickBtn: "ขอราคา →"
+    pickBtn: "ขอราคา →",
+    actBtn: "จองเลย →",
+    activities: [
+      { img: "assets/93_minivan/act_train.jpg", tag: "จองตั๋วรถไฟ", title: "บริการจองตั๋วรถไฟลาว–จีน", desc: "อำนวยความสะดวกจองตั๋วรถไฟความเร็วสูง วังเวียง ↔ เวียงจันทน์ / หลวงพระบาง พร้อมรถตู้รับส่งสถานี", price: "สอบถามราคาพิเศษ", pick: "Vang Vieng Hotel", dest: "Vientiane / Luang Prabang (LCR Train)", svcVal: "Train Tickets Booking" },
+      { img: "assets/93_minivan/act_balloon.jpg", tag: "บอลลูนลมร้อน", title: "ขึ้นบอลลูนชมวิวพระอาทิตย์ขึ้น–ตก วังเวียง", desc: "ชมวิวภูเขาหินปูนและหมอกยามเช้าแบบ 360 องศาเหนือเมืองวังเวียง พร้อมบริการรถรับส่งโรงแรม", price: "สอบถามราคาพิเศษ", pick: "Vang Vieng Hotel", dest: "Hot Air Balloon Launch Site", svcVal: "Hot Air Balloon Booking" },
+      { img: "assets/93_minivan/act_paramotor.jpg", tag: "พารามอเตอร์", title: "บินพารามอเตอร์ชมวิวเมืองวังเวียง", desc: "บินคู่กับนักบินมืออาชีพ สัมผัสสายลมและชมวิวแม่น้ำซองจากมุมสูงอย่างปลอดภัย", price: "สอบถามราคาพิเศษ", pick: "Vang Vieng Hotel", dest: "Vang Vieng Paramotor Airfield", svcVal: "Paramotor Booking" },
+      { img: "assets/93_minivan/act_zipline.jpg", tag: "ซิปไลน์", title: "กิจกรรมโหนสลิงซิปไลน์กลางป่าและภูเขา", desc: "ผจญภัยข้ามยอดไม้และหุบเขาหินปูนสุดตื่นเต้นในวังเวียง เหมาะสำหรับสายลุยและกลุ่มเพื่อน", price: "สอบถามราคาพิเศษ", pick: "Vang Vieng Hotel", dest: "Vang Vieng Zipline Park", svcVal: "Zipline Booking" },
+      { img: "assets/93_minivan/act_kayak.jpg", tag: "พายเรือคายัค", title: "ล่องเรือคายัคแม่น้ำซอง วังเวียง", desc: "พายเรือคายัคชิลๆ ชมธรรมชาติสองฝั่งแม่น้ำซอง พร้อมรถรับส่งและอุปกรณ์ชูชีพครบครัน", price: "สอบถามราคาพิเศษ", pick: "Vang Vieng Hotel", dest: "Nam Song River Kayaking", svcVal: "Kayaking Booking" }
+    ]
   },
   ko: {
     brandSub: "방비엥 프라이빗 미니밴 · VIP 차량 8대 보유 직영",
@@ -452,9 +499,12 @@ const I18N = {
     heroCta: "견적 문의하기 →",
     officeTxt: "🚐 도요타 하이에이스 GL 직영 · 수하물 포함 최대 10인 · VIP 가죽 시트",
     secTours: "실제 보유 차량 & 인기 노선",
+    secActivities: "라오스 기차표 & 방비엥 인기 액티비티 예약",
     secGallery: "실제 차량 외관 및 실내 사진 (클릭 시 확대)",
-    bookTitle: "5가지 정보 입력 후 맞춤 견적 받기",
-    bookSub: "출발지, 목적지, 날짜, 인원, 편도/왕복 여부를 입력하면 WhatsApp으로 바로 전송됩니다.",
+    bookTitle: "예약 및 맞춤 견적 요청하기",
+    bookSub: "원하시는 서비스와 일정 정보를 입력하면 WhatsApp으로 바로 문의가 전송됩니다.",
+    lblService: "이용 서비스 / 액티비티",
+    svcOpts: ["프라이빗 미니밴 (차량 대절)", "라오스–중국 기차표 예약", "열기구 투어 예약", "패러모터 비행 예약", "짚라인 액티비티 예약", "카약킹 투어 예약"],
     lblPickup: "출발지 (픽업 장소)",
     lblDest: "목적지",
     lblDate: "이용 날짜",
@@ -479,7 +529,15 @@ const I18N = {
       { img: "assets/93_minivan/van_seats_wide.jpg", cap: "투톤 VIP 가죽 시트 전체 실내" },
       { img: "assets/93_minivan/van_aisle_clean.jpg", cap: "넓은 중앙 통로 및 쾌적한 객실" }
     ],
-    pickBtn: "견적 요청 →"
+    pickBtn: "견적 요청 →",
+    actBtn: "예약 문의 →",
+    activities: [
+      { img: "assets/93_minivan/act_train.jpg", tag: "기차표 예약", title: "라오스–중국 고속철도 기차표 예매", desc: "방비엥 ↔ 비엔티안·루앙프라방 구간 기차표 예매 대행 및 기차역 픽업·샌딩 원스톱 지원.", price: "맞춤 견적 문의", pick: "Vang Vieng Hotel", dest: "Vientiane / Luang Prabang (LCR Train)", svcVal: "Train Tickets Booking" },
+      { img: "assets/93_minivan/act_balloon.jpg", tag: "열기구", title: "방비엥 일출·일몰 열기구 투어", desc: "방비엥 석회암 카르스트 절경 위를 날아오르는 감동적인 일출·일몰 열기구 체험.", price: "맞춤 견적 문의", pick: "Vang Vieng Hotel", dest: "Hot Air Balloon Launch Site", svcVal: "Hot Air Balloon Booking" },
+      { img: "assets/93_minivan/act_paramotor.jpg", tag: "패러모터", title: "방비엥 탠덤 패러모터 스카이 투어", desc: "숙련된 전문 파일럿과 함께 하늘 위에서 쏭강과 산악 풍경을 내려다보는 짜릿한 비행.", price: "맞춤 견적 문의", pick: "Vang Vieng Hotel", dest: "Vang Vieng Paramotor Airfield", svcVal: "Paramotor Booking" },
+      { img: "assets/93_minivan/act_zipline.jpg", tag: "짚라인", title: "방비엥 정글 & 계곡 짚라인 체험", desc: "푸른 열대 숲과 바위산 사이를 가로지르는 스릴 넘치는 짚라인 코스.", price: "맞춤 견적 문의", pick: "Vang Vieng Hotel", dest: "Vang Vieng Zipline Park", svcVal: "Zipline Booking" },
+      { img: "assets/93_minivan/act_kayak.jpg", tag: "카약킹", title: "남쏭강 카약킹 투어", desc: "잔잔하고 맑은 남쏭강을 따라 패들링하며 방비엥 절경을 감상하는 인기 액티비티.", price: "맞춤 견적 문의", pick: "Vang Vieng Hotel", dest: "Nam Song River Kayaking", svcVal: "Kayaking Booking" }
+    ]
   },
   lo: {
     brandSub: "ລົດຕູ້ສ່ວນຕົວວັງວຽງ · ທີມລົດ VIP 8 ຄັນ",
@@ -489,9 +547,12 @@ const I18N = {
     heroCta: "ຂໍລາຄາດຽວນີ້ →",
     officeTxt: "🚐 ລົດຕູ້ Toyota HiAce GL · ສູງສຸດ 10 ທ່ານພ້ອມກະເປົ໋າ · ເບາະ VIP",
     secTours: "ຮູບພາບລົດຕົວຈິງ ແລະ ເສັ້ນທາງຍອດນິຍົມ",
+    secActivities: "ບໍລິການຈອງປີ້ລົດໄຟ ແລະ ກິດຈະກຳທ່ອງທ່ຽວວັງວຽງ",
     secGallery: "ຮູບພາບລົດ ແລະ ພາຍໃນລົດຕົວຈິງ (ກົດເພື່ອຂະຫຍາຍ)",
-    bookTitle: "ປ້ອນຂໍ້ມູນ 5 ຢ່າງເພື່ອຂໍລາຄາທີ່ດີທີ່ສຸດ",
-    bookSub: "ລະບຸຈຸດຮັບ ຈຸດສົ່ງ ວັນທີ ຈຳນວນຜູ້ໂດຍສານ ແລະ ຖ້ຽວດຽວ/ໄປ-ກັບ ເພື່ອສົ່ງເຂົ້າ WhatsApp ທັນທີ",
+    bookTitle: "ປ້ອນຂໍ້ມູນການຈອງເພື່ອຂໍລາຄາທີ່ດີທີ່ສຸດ",
+    bookSub: "ເລືອກບໍລິການ ຈຸດຮັບ ຈຸດສົ່ງ ວັນທີ ແລະ ຈຳນວນຜູ້ໂດຍສານ ເພື່ອສົ່ງເຂົ້າ WhatsApp ທັນທີ",
+    lblService: "ບໍລິການ / ກິດຈະກຳທີ່ຕ້ອງການຈອງ",
+    svcOpts: ["ລົດຕູ້ສ່ວນຕົວ (Private Minivan)", "ຈອງປີ້ລົດໄຟ ລາວ–ຈີນ", "ຈອງບອນລູນຊົມວິວ", "ຈອງພາຣາມໍເຕີ (Paramotor)", "ຈອງສະລິງໂຫນຊິບລາຍ (Zipline)", "ຈອງພາຍເຮືອຄາຍັກ (Kayaking)"],
     lblPickup: "ຈຸດຮັບ",
     lblDest: "ປາຍທາງ",
     lblDate: "ວັນທີເດີນທາງ",
@@ -516,7 +577,15 @@ const I18N = {
       { img: "assets/93_minivan/van_seats_wide.jpg", cap: "ເບາະໜັງ VIP ນັ່ງສະບາຍທຸກແຖວ" },
       { img: "assets/93_minivan/van_aisle_clean.jpg", cap: "ທາງຍ່າງກາງກວ້າງຂວາງ ແອເຢັນ" }
     ],
-    pickBtn: "ຂໍລາຄາ →"
+    pickBtn: "ຂໍລາຄາ →",
+    actBtn: "ຈອງດຽວນີ້ →",
+    activities: [
+      { img: "assets/93_minivan/act_train.jpg", tag: "ຈອງປີ້ລົດໄຟ", title: "ບໍລິການຈອງປີ້ລົດໄຟ ລາວ–ຈີນ", desc: "ຊ່ວຍຈອງປີ້ລົດໄຟຄວາມໄວສູງ ວັງວຽງ ↔ ວຽງຈັນ / ຫຼວງພະບາງ ພ້ອມບໍລິການລົດຮັບສົ່ງສະຖານີ", price: "ສອບຖາມລາຄາພິເສດ", pick: "Vang Vieng Hotel", dest: "Vientiane / Luang Prabang (LCR Train)", svcVal: "Train Tickets Booking" },
+      { img: "assets/93_minivan/act_balloon.jpg", tag: "ບອນລູນຊົມວິວ", title: "ຂຶ້ນບອນລູນຊົມວິວຕາເວັນຂຶ້ນ–ຕົກ ວັງວຽງ", desc: "ສຳຜັດວິວພູຜາຫີນປູນ ແລະ ທະເລໝອກທີ່ສວຍງາມເໜືອເມືອງວັງວຽງ ພ້ອມລົດຮັບສົ່ງ", price: "ສອບຖາມລາຄາພິເສດ", pick: "Vang Vieng Hotel", dest: "Hot Air Balloon Launch Site", svcVal: "Hot Air Balloon Booking" },
+      { img: "assets/93_minivan/act_paramotor.jpg", tag: "ພາຣາມໍເຕີ", title: "ບິນພາຣາມໍເຕີຊົມວິວເມືອງວັງວຽງ", desc: "ບິນຄູ່ກັບນັກບິນມືອາຊີບ ຊົມວິວແມ່ນ້ຳຊອງ ແລະ ທຳມະຊາດຈາກມຸມສູງຢ່າງປອດໄພ", price: "ສອບຖາມລາຄາພິເສດ", pick: "Vang Vieng Hotel", dest: "Vang Vieng Paramotor Airfield", svcVal: "Paramotor Booking" },
+      { img: "assets/93_minivan/act_zipline.jpg", tag: "ຊິບລາຍ", title: "ຫຼິ້ນສະລິງໂຫນຊິບລາຍກາງປ່າ ແລະ ພູຜາ", desc: "ຜະຈົນໄພຂ້າມປ່າໄມ້ຂຽວງາມ ແລະ ຮ່ອມພູຫີນປູນທີ່ໜ້າຕື່ນເຕັ້ນໃນວັງວຽງ", price: "ສອບຖາມລາຄາພິເສດ", pick: "Vang Vieng Hotel", dest: "Vang Vieng Zipline Park", svcVal: "Zipline Booking" },
+      { img: "assets/93_minivan/act_kayak.jpg", tag: "ພາຍເຮືອຄາຍັກ", title: "ລ່ອງເຮືອຄາຍັກແມ່ນ້ຳຊອງ ວັງວຽງ", desc: "ພາຍເຮືອຄາຍັກຊົມທຳມະຊາດສອງຝັ່ງແມ່ນ້ຳຊອງ ພ້ອມອຸປະກອນຊູຊີບ ແລະ ລົດຮັບສົ່ງ", price: "ສອບຖາມລາຄາພິເສດ", pick: "Vang Vieng Hotel", dest: "Nam Song River Kayaking", svcVal: "Kayaking Booking" }
+    ]
   }
 };
 
@@ -550,9 +619,8 @@ function clampPax(el) {
   if (v < 1) el.value = 1;
 }
 
-function renderCards(lang) {
-  const data = I18N[lang];
-  document.getElementById('tours-grid').innerHTML = data.cards.map((c, idx) => `
+function buildServiceCard(c, btnText, clickHandler) {
+  return `
     <div class="card">
       <img src="${c.img}" alt="${c.title}">
       <div class="card-body">
@@ -561,11 +629,17 @@ function renderCards(lang) {
         <p>${c.desc}</p>
         <div class="card-foot">
           <span class="price">${c.price}</span>
-          <button class="pick-btn" onclick="pickRoute(${idx})">${data.pickBtn}</button>
+          <button class="pick-btn" onclick="${clickHandler}">${btnText}</button>
         </div>
       </div>
     </div>
-  `).join('');
+  `;
+}
+
+function renderCards(lang) {
+  const data = I18N[lang];
+  document.getElementById('tours-grid').innerHTML = data.cards.map((c, idx) => buildServiceCard(c, data.pickBtn, `pickRoute(${idx})`)).join('');
+  document.getElementById('activities-grid').innerHTML = data.activities.map((c, idx) => buildServiceCard(c, data.actBtn, `pickActivity(${idx})`)).join('');
 
   document.getElementById('gallery-grid').innerHTML = data.gallery.map((g, idx) => `
     <div class="g-card" onclick="openGallery(${idx})">
@@ -597,9 +671,16 @@ function setLang(lang, shortLbl) {
   document.getElementById('hero-cta').textContent = d.heroCta;
   document.getElementById('office-txt').textContent = d.officeTxt;
   document.getElementById('sec-tours').textContent = d.secTours;
+  document.getElementById('sec-activities').textContent = d.secActivities;
   document.getElementById('sec-gallery').textContent = d.secGallery;
   document.getElementById('book-title').textContent = d.bookTitle;
   document.getElementById('book-sub').textContent = d.bookSub;
+  document.getElementById('lbl-service').textContent = d.lblService;
+  const svcIds = ['opt-svc-van', 'opt-svc-train', 'opt-svc-balloon', 'opt-svc-paramotor', 'opt-svc-zipline', 'opt-svc-kayak'];
+  svcIds.forEach((id, i) => {
+    const opt = document.getElementById(id);
+    if (opt && d.svcOpts[i]) opt.textContent = d.svcOpts[i];
+  });
   document.getElementById('lbl-pickup').textContent = d.lblPickup;
   document.getElementById('lbl-dest').textContent = d.lblDest;
   document.getElementById('lbl-date').textContent = d.lblDate;
@@ -617,12 +698,22 @@ function setLang(lang, shortLbl) {
 
 function pickRoute(idx) {
   const c = I18N[curLang].cards[idx];
+  document.getElementById('sel-service').value = 'Private Minivan Transfer';
+  document.getElementById('inp-pickup').value = c.pick;
+  document.getElementById('inp-dest').value = c.dest;
+  document.getElementById('book-box').scrollIntoView({ behavior: 'smooth' });
+}
+
+function pickActivity(idx) {
+  const c = I18N[curLang].activities[idx];
+  document.getElementById('sel-service').value = c.svcVal;
   document.getElementById('inp-pickup').value = c.pick;
   document.getElementById('inp-dest').value = c.dest;
   document.getElementById('book-box').scrollIntoView({ behavior: 'smooth' });
 }
 
 function sendBooking() {
+  const service = document.getElementById('sel-service').value || 'Private Minivan Transfer';
   const pickup = document.getElementById('inp-pickup').value || 'Vang Vieng';
   const dest = document.getElementById('inp-dest').value || 'Nong Khai';
   const dt = document.getElementById('inp-date').value || '2026-12-12';
@@ -630,7 +721,7 @@ function sendBooking() {
   if (isNaN(pax) || pax < 1) pax = 1;
   if (pax > 10) pax = 10;
   const trip = document.getElementById('sel-trip').value;
-  const msg = `Hello Benjamin Transportation! Quote Request:\n• Pick-up location: ${pickup}\n• Destination: ${dest}\n• Travel date: ${dt}\n• Passengers: ${pax} (Max 10 w/ luggage)\n• Trip type: ${trip}\n• Guest Language: ${LANG_NAMES[curLang]}`;
+  const msg = `Hello Benjamin Transportation! Quote Request:\n• Service: ${service}\n• Pick-up location: ${pickup}\n• Destination: ${dest}\n• Travel date: ${dt}\n• Passengers: ${pax} (Max 10 w/ luggage)\n• Trip type: ${trip}\n• Guest Language: ${LANG_NAMES[curLang]}`;
   window.location.href = 'https://wa.me/8562097696976?text=' + encodeURIComponent(msg);
 }
 
