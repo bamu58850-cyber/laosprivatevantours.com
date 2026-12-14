@@ -105,6 +105,19 @@
   }
   .sec-title { margin: 0 0 14px; font-size: 21px; font-weight: 900; color: var(--navy); }
   .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(250px, 100%), 1fr)); gap: 16px; margin-bottom: 24px; }
+  @media (min-width: 1024px) {
+    #activities-grid {
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 12px;
+    }
+    #activities-grid .card img { height: 145px; }
+    #activities-grid .card-body { padding: 11px; }
+    #activities-grid .card h3 { font-size: 14px; line-height: 1.32; }
+    #activities-grid .card p { font-size: 12px; line-height: 1.4; }
+    #activities-grid .card-foot { gap: 6px; padding-top: 8px; }
+    #activities-grid .price { font-size: 11.5px; line-height: 1.25; }
+    #activities-grid .pick-btn { padding: 6px 10px; font-size: 11px; }
+  }
   .card {
     background: var(--card); border: 1.5px solid var(--border); border-radius: 14px;
     overflow: hidden; box-shadow: 0 4px 14px rgba(15, 23, 42, 0.05); display: flex; flex-direction: column;
