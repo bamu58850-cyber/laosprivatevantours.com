@@ -106,16 +106,24 @@
   .sec-title { margin: 0 0 14px; font-size: 21px; font-weight: 900; color: var(--navy); }
   .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(250px, 100%), 1fr)); gap: 16px; margin-bottom: 24px; }
   @media (min-width: 1024px) {
+    #tours-grid,
     #activities-grid {
       grid-template-columns: repeat(5, minmax(0, 1fr));
       gap: 12px;
     }
+    #tours-grid .card img,
     #activities-grid .card img { height: 145px; }
+    #tours-grid .card-body,
     #activities-grid .card-body { padding: 11px; }
+    #tours-grid .card h3,
     #activities-grid .card h3 { font-size: 14px; line-height: 1.32; }
+    #tours-grid .card p,
     #activities-grid .card p { font-size: 12px; line-height: 1.4; }
+    #tours-grid .card-foot,
     #activities-grid .card-foot { gap: 6px; padding-top: 8px; }
+    #tours-grid .price,
     #activities-grid .price { font-size: 11.5px; line-height: 1.25; }
+    #tours-grid .pick-btn,
     #activities-grid .pick-btn { padding: 6px 10px; font-size: 11px; }
   }
   .card {
@@ -400,7 +408,8 @@ const I18N = {
       { img: "assets/93_minivan/fleet_lineup.jpg", tag: "8-Van Fleet", title: "Nong Khai ↔ Vang Vieng", desc: "Reliable fleet of 8 modern Toyota HiAce GL vans for smooth cross-border transfers.", price: "$300 one-way", pick: "Nong Khai Border (Thailand)", dest: "Vang Vieng Hotel" },
       { img: "assets/93_minivan/van_exterior_7439.jpg", tag: "Railway / Airport", title: "Vientiane Airport ↔ Vang Vieng", desc: "Clean modern Toyota HiAce GL pickup at Vang Vieng Railway Station or Vientiane Airport.", price: "1–4 pax: $130 · 5–9 pax: $160", pick: "Vang Vieng Railway Station", dest: "Vientiane Wattay Airport" },
       { img: "assets/93_minivan/seats_vip.jpg", tag: "Station + Day Tour", title: "Vang Vieng Station & City Tour", desc: "Pickup from Vang Vieng Railway Station to hotel, private van tour & return transfer to the station.", price: "$80 / van", pick: "Vang Vieng Railway Station", dest: "Hotel · City Tour · Railway Station" },
-      { img: "assets/93_minivan/luggage_bay.jpg", tag: "Max 10 Pax w/ Luggage", title: "VTE – VV – Muang Fuang – VTE (2N/3D)", desc: "Up to 10 passengers with luggage. Also serves Khammouane, Luang Prabang & Phonsavan.", price: "$400 / 3 days", pick: "Vientiane Wattay Airport", dest: "Vang Vieng Hotel" }
+      { img: "assets/93_minivan/luggage_bay.jpg", tag: "Max 10 Pax w/ Luggage", title: "VTE – VV – Muang Fuang – VTE (2N/3D)", desc: "Up to 10 passengers with luggage. Also serves Khammouane, Luang Prabang & Phonsavan.", price: "$400 / 3 days", pick: "Vientiane Wattay Airport", dest: "Vang Vieng Hotel" },
+      { img: "assets/93_minivan/van_exterior_9669.jpg", tag: "VIP Cross-Border", title: "Nong Khai – VTE – VV – Nong Khai (3D/2N)", desc: "Round-trip from Nong Khai with border fee included. VIP private van — just stay comfortable inside.", price: "$1,150 / 3 days", pick: "Nong Khai (Thailand)", dest: "Vientiane · Vang Vieng · Return Nong Khai" }
     ],
     gallery: [
       { img: "assets/93_minivan/van_exterior_9669.jpg", cap: "New Toyota HiAce GL · Fleet Van #9669" },
@@ -448,7 +457,8 @@ const I18N = {
       { img: "assets/93_minivan/fleet_lineup.jpg", tag: "8台车队直营", title: "泰国廊开 ↔ 万荣专车", desc: "8台白色高顶海狮整齐待命，跨境直达无需换乘，团队出行超稳。", price: "$300 单程", pick: "Nong Khai Border (Thailand)", dest: "Vang Vieng Hotel" },
       { img: "assets/93_minivan/van_exterior_7439.jpg", tag: "高铁 / 机场", title: "万象机场 ↔ 万荣专车", desc: "实拍新款高顶海狮专车接送，中老铁路万荣站或万象瓦岱机场直达酒店。", price: "1–4人 $130 · 5–9人 $160", pick: "Vang Vieng Railway Station", dest: "Vientiane Wattay Airport" },
       { img: "assets/93_minivan/seats_vip.jpg", tag: "高铁接送 + 一日游", title: "万荣高铁站接送 + 市区一日游", desc: "含万荣站接站送酒店、当天专车市区游玩及结束后送回万荣高铁站。", price: "$80 / 车", pick: "Vang Vieng Railway Station", dest: "Hotel · City Tour · Railway Station" },
-      { img: "assets/93_minivan/luggage_bay.jpg", tag: "含行李最多10人", title: "万象–万荣–孟富昂–万象（3天2晚）", desc: "含行李最多乘 10 人；亦承接甘蒙、琅勃拉邦、丰沙湾包车。", price: "$400 / 3天", pick: "Vientiane Wattay Airport", dest: "Vang Vieng Hotel" }
+      { img: "assets/93_minivan/luggage_bay.jpg", tag: "含行李最多10人", title: "万象–万荣–孟富昂–万象（3天2晚）", desc: "含行李最多乘 10 人；亦承接甘蒙、琅勃拉邦、丰沙湾包车。", price: "$400 / 3天", pick: "Vientiane Wattay Airport", dest: "Vang Vieng Hotel" },
+      { img: "assets/93_minivan/van_exterior_9669.jpg", tag: "VIP 跨境往返", title: "廊开–万象–万荣–廊开（3天2晚）", desc: "泰国廊开起止往返，含跨境口岸费；VIP 专车省心随行，全程舒享座舱。", price: "$1,150 / 3天", pick: "Nong Khai (Thailand)", dest: "Vientiane · Vang Vieng · Return Nong Khai" }
     ],
     gallery: [
       { img: "assets/93_minivan/van_exterior_9669.jpg", cap: "新款高顶丰田海狮外观实拍 (#9669)" },
@@ -496,7 +506,8 @@ const I18N = {
       { img: "assets/93_minivan/fleet_lineup.jpg", tag: "รถตู้ทีมงาน 8 คัน", title: "หนองคาย ↔ วังเวียง", desc: "รถตู้ Toyota HiAce GL สภาพใหม่เอี่ยม 8 คัน พร้อมให้บริการแบบส่วนตัว", price: "$300 เที่ยวเดียว", pick: "Nong Khai Border (Thailand)", dest: "Vang Vieng Hotel" },
       { img: "assets/93_minivan/van_exterior_7439.jpg", tag: "รถไฟ / สนามบิน", title: "สนามบินเวียงจันทน์ ↔ วังเวียง", desc: "รถตู้ Toyota HiAce GL รับส่งตรงเวลาจากสถานีรถไฟและสนามบินวัดไต", price: "1–4 ท่าน $130 · 5–9 ท่าน $160", pick: "Vang Vieng Railway Station", dest: "Vientiane Wattay Airport" },
       { img: "assets/93_minivan/seats_vip.jpg", tag: "รับส่งสถานีรถไฟ + ทัวร์", title: "รับส่งสถานีรถไฟ + ซิตี้ทัวร์วังเวียง", desc: "รับจากสถานีรถไฟวังเวียงส่งโรงแรม พาเที่ยวเต็มวัน และส่งกลับสถานีรถไฟ", price: "$80 / คัน", pick: "Vang Vieng Railway Station", dest: "Hotel · City Tour · Railway Station" },
-      { img: "assets/93_minivan/luggage_bay.jpg", tag: "สูงสุด 10 ท่านพร้อมกระเป๋า", title: "เวียงจันทน์–วังเวียง–เมืองเฟือง (3วัน2คืน)", desc: "สูงสุด 10 ท่านพร้อมกระเป๋า · มีบริการไปคำม่วน หลวงพระบาง และโพนสะหวัน", price: "$400 / 3 วัน", pick: "Vientiane Wattay Airport", dest: "Vang Vieng Hotel" }
+      { img: "assets/93_minivan/luggage_bay.jpg", tag: "สูงสุด 10 ท่านพร้อมกระเป๋า", title: "เวียงจันทน์–วังเวียง–เมืองเฟือง (3วัน2คืน)", desc: "สูงสุด 10 ท่านพร้อมกระเป๋า · มีบริการไปคำม่วน หลวงพระบาง และโพนสะหวัน", price: "$400 / 3 วัน", pick: "Vientiane Wattay Airport", dest: "Vang Vieng Hotel" },
+      { img: "assets/93_minivan/van_exterior_9669.jpg", tag: "VIP ข้ามแดนไป-กลับ", title: "หนองคาย–เวียงจันทน์–วังเวียง–หนองคาย (3วัน2คืน)", desc: "รับ-ส่งเริ่มต้นและกลับหนองคาย รวมค่าธรรมเนียมข้ามแดนแล้ว รถตู้ VIP ส่วนตัวนั่งสบายตลอดทริป", price: "$1,150 / 3 วัน", pick: "Nong Khai (Thailand)", dest: "Vientiane · Vang Vieng · Return Nong Khai" }
     ],
     gallery: [
       { img: "assets/93_minivan/van_exterior_9669.jpg", cap: "รถตู้ Toyota HiAce GL ทะเบียน 9669" },
@@ -544,7 +555,8 @@ const I18N = {
       { img: "assets/93_minivan/fleet_lineup.jpg", tag: "8대 직영 차고지", title: "농카이 국경 ↔ 방비엥", desc: "최신 도요타 하이에이스 GL 8대 보유로 가족·단체 여행도 넉넉하게 이동합니다.", price: "$300 편도", pick: "Nong Khai Border (Thailand)", dest: "Vang Vieng Hotel" },
       { img: "assets/93_minivan/van_exterior_7439.jpg", tag: "기차역 / 공항", title: "비엔티안 공항 ↔ 방비엥", desc: "신형 도요타 하이에이스 GL 차량으로 기차역 및 공항 단독 픽업.", price: "1–4인 $130 · 5–9인 $160", pick: "Vang Vieng Railway Station", dest: "Vientiane Wattay Airport" },
       { img: "assets/93_minivan/seats_vip.jpg", tag: "기차역 픽업 + 투어", title: "방비엥 기차역 픽업 + 시티 투어", desc: "방비엥 기차역→호텔 픽업, 당일 프라이빗 투어 및 기차역 샌딩 포함.", price: "$80 / 대", pick: "Vang Vieng Railway Station", dest: "Hotel · City Tour · Railway Station" },
-      { img: "assets/93_minivan/luggage_bay.jpg", tag: "수하물 포함 최대 10인", title: "비엔티안–방비엥–무앙푸앙 (2박 3일)", desc: "수하물 포함 최대 10인 · 캄무안, 루앙프라방, 폰사완 이동 가능", price: "$400 / 3일", pick: "Vientiane Wattay Airport", dest: "Vang Vieng Hotel" }
+      { img: "assets/93_minivan/luggage_bay.jpg", tag: "수하물 포함 최대 10인", title: "비엔티안–방비엥–무앙푸앙 (2박 3일)", desc: "수하물 포함 최대 10인 · 캄무안, 루앙프라방, 폰사완 이동 가능", price: "$400 / 3일", pick: "Vientiane Wattay Airport", dest: "Vang Vieng Hotel" },
+      { img: "assets/93_minivan/van_exterior_9669.jpg", tag: "VIP 국경 왕복", title: "농카이–비엔티안–방비엥–농카이 (2박 3일)", desc: "태국 농카이 출발·도착 왕복, 국경 통관비 포함 VIP 프라이빗 밴 투어.", price: "$1,150 / 3일", pick: "Nong Khai (Thailand)", dest: "Vientiane · Vang Vieng · Return Nong Khai" }
     ],
     gallery: [
       { img: "assets/93_minivan/van_exterior_9669.jpg", cap: "신형 도요타 하이에이스 GL (#9669)" },
@@ -592,7 +604,8 @@ const I18N = {
       { img: "assets/93_minivan/fleet_lineup.jpg", tag: "ທີມລົດ 8 ຄັນ", title: "ໜອງຄາຍ ↔ ວັງວຽງ", desc: "ລົດຕູ້ Toyota HiAce GL ສະພາບໃໝ່ 8 ຄັນ ພ້ອມໃຫ້ບໍລິການສ່ວນຕົວ", price: "$300 ຖ້ຽວດຽວ", pick: "Nong Khai Border (Thailand)", dest: "Vang Vieng Hotel" },
       { img: "assets/93_minivan/van_exterior_7439.jpg", tag: "ສະຖານີລົດໄຟ/ສະໜາມບິນ", title: "ສະໜາມບິນວຽງຈັນ ↔ ວັງວຽງ", desc: "ຮັບສົ່ງກົງເວລາຈາກສະຖານີລົດໄຟລາວ–ຈີນ ແລະ ສະໜາມບິນວັດໄຕ", price: "1–4 ທ່ານ $130 · 5–9 ທ່ານ $160", pick: "Vang Vieng Railway Station", dest: "Vientiane Wattay Airport" },
       { img: "assets/93_minivan/seats_vip.jpg", tag: "ຮັບສົ່ງສະຖານີ + ທົວ", title: "ຮັບສົ່ງສະຖານີລົດໄຟ + ຊິຕີ້ທົວວັງວຽງ", desc: "ຮັບຈາກສະຖານີລົດໄຟວັງວຽງສົ່ງໂຮງແຮມ, ພາທ່ຽວເຕັມມື້ ແລະ ສົ່ງກັບສະຖານີລົດໄຟ", price: "$80 / ຄັນ", pick: "Vang Vieng Railway Station", dest: "Hotel · City Tour · Railway Station" },
-      { img: "assets/93_minivan/luggage_bay.jpg", tag: "ສູງສຸດ 10 ທ່ານພ້ອມກະເປົ໋າ", title: "ວຽງຈັນ–ວັງວຽງ–ເມືອງເຟືອງ (3ວັນ2ຄືນ)", desc: "ສູງສຸດ 10 ຄົນພ້ອມກະເປົ໋າ · ໄປຄຳມ່ວນ ຫຼວງພະບາງ ແລະ ໂພນສະຫວັນໄດ້", price: "$400 / 3 ວັນ", pick: "Vientiane Wattay Airport", dest: "Vang Vieng Hotel" }
+      { img: "assets/93_minivan/luggage_bay.jpg", tag: "ສູງສຸດ 10 ທ່ານພ້ອມກະເປົ໋າ", title: "ວຽງຈັນ–ວັງວຽງ–ເມືອງເຟືອງ (3ວັນ2ຄືນ)", desc: "ສູງສຸດ 10 ຄົນພ້ອມກະເປົ໋າ · ໄປຄຳມ່ວນ ຫຼວງພະບາງ ແລະ ໂພນສະຫວັນໄດ້", price: "$400 / 3 ວັນ", pick: "Vientiane Wattay Airport", dest: "Vang Vieng Hotel" },
+      { img: "assets/93_minivan/van_exterior_9669.jpg", tag: "VIP ຂ້າມແດນໄປ-ກັບ", title: "ໜອງຄາຍ–ວຽງຈັນ–ວັງວຽງ–ໜອງຄາຍ (3ວັນ2ຄືນ)", desc: "ໄປ-ກັບໜອງຄາຍ ລວມຄ່າຂ້າມແດນແລ້ວ ລົດຕູ້ VIP ສ່ວນຕົວນັ່ງສະບາຍຕະຫຼອດການເດີນທາງ.", price: "$1,150 / 3 ວັນ", pick: "Nong Khai (Thailand)", dest: "Vientiane · Vang Vieng · Return Nong Khai" }
     ],
     gallery: [
       { img: "assets/93_minivan/van_exterior_9669.jpg", cap: "ລົດຕູ້ Toyota HiAce GL ທະບຽນ 9669" },
