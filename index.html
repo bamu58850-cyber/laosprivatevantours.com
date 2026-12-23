@@ -132,7 +132,7 @@
   .card h3 { margin: 0 0 6px; font-size: 15.5px; font-weight: 800; color: var(--ink); }
   .card p { margin: 0 0 10px; font-size: 13px; color: var(--muted); flex: 1; }
   .card-foot { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding-top: 10px; border-top: 1px solid #f1f5f9; }
-  .price { font-size: 13.5px; font-weight: 900; color: #0369a1; }
+  .price { font-size: 13px; font-weight: 900; color: #0369a1; line-height: 1.3; min-width: 0; }
   .pick-btn {
     background: var(--green); color: #fff; border: none; border-radius: 999px;
     padding: 7px 14px; font-size: 12px; font-weight: 800; cursor: pointer;
@@ -398,8 +398,8 @@ const I18N = {
     bcelD: "Scan directly with BCEL One (Laos LaoQR) or transfer to our Laos BCEL LAK bank account — zero middleman fees.",
     cards: [
       { img: "assets/93_minivan/fleet_lineup.jpg", tag: "8-Van Fleet", title: "Nong Khai ↔ Vang Vieng", desc: "Reliable fleet of 8 modern Toyota HiAce GL vans for smooth cross-border transfers.", price: "$300 one-way", pick: "Nong Khai Border (Thailand)", dest: "Vang Vieng Hotel" },
-      { img: "assets/93_minivan/van_exterior_7439.jpg", tag: "Railway / Airport", title: "Vientiane Airport ↔ Vang Vieng", desc: "Clean modern Toyota HiAce GL pickup at Vang Vieng Railway Station or Vientiane Airport.", price: "$150 one-way", pick: "Vang Vieng Railway Station", dest: "Vientiane Wattay Airport" },
-      { img: "assets/93_minivan/seats_vip.jpg", tag: "VIP Captain Seats", title: "Vang Vieng City Tour (Private Van)", desc: "Individual two-tone leather seats with wide aisle & cool A/C for families & groups.", price: "$70 / van", pick: "Vang Vieng Hotel", dest: "Vang Vieng Day Tour" },
+      { img: "assets/93_minivan/van_exterior_7439.jpg", tag: "Railway / Airport", title: "Vientiane Airport ↔ Vang Vieng", desc: "Clean modern Toyota HiAce GL pickup at Vang Vieng Railway Station or Vientiane Airport.", price: "1–4 pax: $130 · 5–9 pax: $160", pick: "Vang Vieng Railway Station", dest: "Vientiane Wattay Airport" },
+      { img: "assets/93_minivan/seats_vip.jpg", tag: "Station + Day Tour", title: "Vang Vieng Station & City Tour", desc: "Pickup from Vang Vieng Railway Station to hotel, private van tour & return transfer to the station.", price: "$80 / van", pick: "Vang Vieng Railway Station", dest: "Hotel · City Tour · Railway Station" },
       { img: "assets/93_minivan/luggage_bay.jpg", tag: "Max 10 Pax w/ Luggage", title: "VTE – VV – Muang Fuang – VTE (2N/3D)", desc: "Up to 10 passengers with luggage. Also serves Khammouane, Luang Prabang & Phonsavan.", price: "$400 / 3 days", pick: "Vientiane Wattay Airport", dest: "Vang Vieng Hotel" }
     ],
     gallery: [
@@ -446,8 +446,8 @@ const I18N = {
     bcelD: "支持使用老挝 BCEL One 直接扫 LaoQR 码或转账至老挝 BCEL 基普账户，官方直收免平台抽成。",
     cards: [
       { img: "assets/93_minivan/fleet_lineup.jpg", tag: "8台车队直营", title: "泰国廊开 ↔ 万荣专车", desc: "8台白色高顶海狮整齐待命，跨境直达无需换乘，团队出行超稳。", price: "$300 单程", pick: "Nong Khai Border (Thailand)", dest: "Vang Vieng Hotel" },
-      { img: "assets/93_minivan/van_exterior_7439.jpg", tag: "高铁 / 机场", title: "万象机场 ↔ 万荣专车", desc: "实拍新款高顶海狮专车接送，中老铁路万荣站或万象瓦岱机场直达酒店。", price: "$150 单程", pick: "Vang Vieng Railway Station", dest: "Vientiane Wattay Airport" },
-      { img: "assets/93_minivan/seats_vip.jpg", tag: "VIP 独立座椅", title: "万荣市区包车一日游", desc: "双拼色独立靠背航空座椅与宽敞过道，长途坐着不累。", price: "$70 / 车", pick: "Vang Vieng Hotel", dest: "Vang Vieng Full-Day Tour" },
+      { img: "assets/93_minivan/van_exterior_7439.jpg", tag: "高铁 / 机场", title: "万象机场 ↔ 万荣专车", desc: "实拍新款高顶海狮专车接送，中老铁路万荣站或万象瓦岱机场直达酒店。", price: "1–4人 $130 · 5–9人 $160", pick: "Vang Vieng Railway Station", dest: "Vientiane Wattay Airport" },
+      { img: "assets/93_minivan/seats_vip.jpg", tag: "高铁接送 + 一日游", title: "万荣高铁站接送 + 市区一日游", desc: "含万荣站接站送酒店、当天专车市区游玩及结束后送回万荣高铁站。", price: "$80 / 车", pick: "Vang Vieng Railway Station", dest: "Hotel · City Tour · Railway Station" },
       { img: "assets/93_minivan/luggage_bay.jpg", tag: "含行李最多10人", title: "万象–万荣–孟富昂–万象（3天2晚）", desc: "含行李最多乘 10 人；亦承接甘蒙、琅勃拉邦、丰沙湾包车。", price: "$400 / 3天", pick: "Vientiane Wattay Airport", dest: "Vang Vieng Hotel" }
     ],
     gallery: [
@@ -494,8 +494,8 @@ const I18N = {
     bcelD: "สแกนจ่ายผ่านแอป BCEL One (LaoQR) หรือโอนเข้าบัญชีธนาคารลาว BCEL (LAK) โดยตรง ไม่มีค่าธรรมเนียมกลาง",
     cards: [
       { img: "assets/93_minivan/fleet_lineup.jpg", tag: "รถตู้ทีมงาน 8 คัน", title: "หนองคาย ↔ วังเวียง", desc: "รถตู้ Toyota HiAce GL สภาพใหม่เอี่ยม 8 คัน พร้อมให้บริการแบบส่วนตัว", price: "$300 เที่ยวเดียว", pick: "Nong Khai Border (Thailand)", dest: "Vang Vieng Hotel" },
-      { img: "assets/93_minivan/van_exterior_7439.jpg", tag: "รถไฟ / สนามบิน", title: "สนามบินเวียงจันทน์ ↔ วังเวียง", desc: "รถตู้ Toyota HiAce GL รับส่งตรงเวลาจากสถานีรถไฟและสนามบินวัดไต", price: "$150 เที่ยวเดียว", pick: "Vang Vieng Railway Station", dest: "Vientiane Wattay Airport" },
-      { img: "assets/93_minivan/seats_vip.jpg", tag: "เบาะ VIP นั่งสบาย", title: "ซิตี้ทัวร์วังเวียง (รถตู้ส่วนตัว)", desc: "ภายในสะอาดเอี่ยม แอร์เย็นทั่วคัน เดินทางเป็นครอบครัวหรือกลุ่มเพื่อนสบายสุดๆ", price: "$70 / คัน", pick: "Vang Vieng Hotel", dest: "Vang Vieng Day Tour" },
+      { img: "assets/93_minivan/van_exterior_7439.jpg", tag: "รถไฟ / สนามบิน", title: "สนามบินเวียงจันทน์ ↔ วังเวียง", desc: "รถตู้ Toyota HiAce GL รับส่งตรงเวลาจากสถานีรถไฟและสนามบินวัดไต", price: "1–4 ท่าน $130 · 5–9 ท่าน $160", pick: "Vang Vieng Railway Station", dest: "Vientiane Wattay Airport" },
+      { img: "assets/93_minivan/seats_vip.jpg", tag: "รับส่งสถานีรถไฟ + ทัวร์", title: "รับส่งสถานีรถไฟ + ซิตี้ทัวร์วังเวียง", desc: "รับจากสถานีรถไฟวังเวียงส่งโรงแรม พาเที่ยวเต็มวัน และส่งกลับสถานีรถไฟ", price: "$80 / คัน", pick: "Vang Vieng Railway Station", dest: "Hotel · City Tour · Railway Station" },
       { img: "assets/93_minivan/luggage_bay.jpg", tag: "สูงสุด 10 ท่านพร้อมกระเป๋า", title: "เวียงจันทน์–วังเวียง–เมืองเฟือง (3วัน2คืน)", desc: "สูงสุด 10 ท่านพร้อมกระเป๋า · มีบริการไปคำม่วน หลวงพระบาง และโพนสะหวัน", price: "$400 / 3 วัน", pick: "Vientiane Wattay Airport", dest: "Vang Vieng Hotel" }
     ],
     gallery: [
@@ -542,8 +542,8 @@ const I18N = {
     bcelD: "라오스 BCEL One 앱(LaoQR) 스캔 또는 라오스 BCEL 낍(LAK) 계좌로 수수료 없이 바로 결제하세요.",
     cards: [
       { img: "assets/93_minivan/fleet_lineup.jpg", tag: "8대 직영 차고지", title: "농카이 국경 ↔ 방비엥", desc: "최신 도요타 하이에이스 GL 8대 보유로 가족·단체 여행도 넉넉하게 이동합니다.", price: "$300 편도", pick: "Nong Khai Border (Thailand)", dest: "Vang Vieng Hotel" },
-      { img: "assets/93_minivan/van_exterior_7439.jpg", tag: "기차역 / 공항", title: "비엔티안 공항 ↔ 방비엥", desc: "신형 도요타 하이에이스 GL 차량으로 기차역 및 공항 단독 픽업.", price: "$150 편도", pick: "Vang Vieng Railway Station", dest: "Vientiane Wattay Airport" },
-      { img: "assets/93_minivan/seats_vip.jpg", tag: "VIP 독립 시트", title: "방비엥 시티 투어 (프라이빗 밴)", desc: "장거리 이동에도 피로감이 적은 넓은 레그룸과 빵빵한 에어컨 완비.", price: "$70 / 대", pick: "Vang Vieng Hotel", dest: "Vang Vieng Day Tour" },
+      { img: "assets/93_minivan/van_exterior_7439.jpg", tag: "기차역 / 공항", title: "비엔티안 공항 ↔ 방비엥", desc: "신형 도요타 하이에이스 GL 차량으로 기차역 및 공항 단독 픽업.", price: "1–4인 $130 · 5–9인 $160", pick: "Vang Vieng Railway Station", dest: "Vientiane Wattay Airport" },
+      { img: "assets/93_minivan/seats_vip.jpg", tag: "기차역 픽업 + 투어", title: "방비엥 기차역 픽업 + 시티 투어", desc: "방비엥 기차역→호텔 픽업, 당일 프라이빗 투어 및 기차역 샌딩 포함.", price: "$80 / 대", pick: "Vang Vieng Railway Station", dest: "Hotel · City Tour · Railway Station" },
       { img: "assets/93_minivan/luggage_bay.jpg", tag: "수하물 포함 최대 10인", title: "비엔티안–방비엥–무앙푸앙 (2박 3일)", desc: "수하물 포함 최대 10인 · 캄무안, 루앙프라방, 폰사완 이동 가능", price: "$400 / 3일", pick: "Vientiane Wattay Airport", dest: "Vang Vieng Hotel" }
     ],
     gallery: [
@@ -590,8 +590,8 @@ const I18N = {
     bcelD: "ສະແກນຈ່າຍໂດຍກົງຜ່ານ BCEL One (LaoQR) ຫຼື ໂອນເຂົ້າບັນຊີທະນາຄານການຄ້າລາວ BCEL (LAK) ໂດຍກົງ.",
     cards: [
       { img: "assets/93_minivan/fleet_lineup.jpg", tag: "ທີມລົດ 8 ຄັນ", title: "ໜອງຄາຍ ↔ ວັງວຽງ", desc: "ລົດຕູ້ Toyota HiAce GL ສະພາບໃໝ່ 8 ຄັນ ພ້ອມໃຫ້ບໍລິການສ່ວນຕົວ", price: "$300 ຖ້ຽວດຽວ", pick: "Nong Khai Border (Thailand)", dest: "Vang Vieng Hotel" },
-      { img: "assets/93_minivan/van_exterior_7439.jpg", tag: "ສະຖານີລົດໄຟ/ສະໜາມບິນ", title: "ສະໜາມບິນວຽງຈັນ ↔ ວັງວຽງ", desc: "ຮັບສົ່ງກົງເວລາຈາກສະຖານີລົດໄຟລາວ–ຈີນ ແລະ ສະໜາມບິນວັດໄຕ", price: "$150 ຖ້ຽວດຽວ", pick: "Vang Vieng Railway Station", dest: "Vientiane Wattay Airport" },
-      { img: "assets/93_minivan/seats_vip.jpg", tag: "ເບາະ VIP ນັ່ງສະບາຍ", title: "ຊິຕີ້ທົວວັງວຽງ (ລົດຕູ້ສ່ວນຕົວ)", desc: "ສະອາດແອເຢັນທົ່ວຄັນ ເໝາະສຳລັບຄອບຄົວ ແລະ ກຸ່ມເພື່ອນ", price: "$70 / ຄັນ", pick: "Vang Vieng Hotel", dest: "Vang Vieng Day Tour" },
+      { img: "assets/93_minivan/van_exterior_7439.jpg", tag: "ສະຖານີລົດໄຟ/ສະໜາມບິນ", title: "ສະໜາມບິນວຽງຈັນ ↔ ວັງວຽງ", desc: "ຮັບສົ່ງກົງເວລາຈາກສະຖານີລົດໄຟລາວ–ຈີນ ແລະ ສະໜາມບິນວັດໄຕ", price: "1–4 ທ່ານ $130 · 5–9 ທ່ານ $160", pick: "Vang Vieng Railway Station", dest: "Vientiane Wattay Airport" },
+      { img: "assets/93_minivan/seats_vip.jpg", tag: "ຮັບສົ່ງສະຖານີ + ທົວ", title: "ຮັບສົ່ງສະຖານີລົດໄຟ + ຊິຕີ້ທົວວັງວຽງ", desc: "ຮັບຈາກສະຖານີລົດໄຟວັງວຽງສົ່ງໂຮງແຮມ, ພາທ່ຽວເຕັມມື້ ແລະ ສົ່ງກັບສະຖານີລົດໄຟ", price: "$80 / ຄັນ", pick: "Vang Vieng Railway Station", dest: "Hotel · City Tour · Railway Station" },
       { img: "assets/93_minivan/luggage_bay.jpg", tag: "ສູງສຸດ 10 ທ່ານພ້ອມກະເປົ໋າ", title: "ວຽງຈັນ–ວັງວຽງ–ເມືອງເຟືອງ (3ວັນ2ຄືນ)", desc: "ສູງສຸດ 10 ຄົນພ້ອມກະເປົ໋າ · ໄປຄຳມ່ວນ ຫຼວງພະບາງ ແລະ ໂພນສະຫວັນໄດ້", price: "$400 / 3 ວັນ", pick: "Vientiane Wattay Airport", dest: "Vang Vieng Hotel" }
     ],
     gallery: [
